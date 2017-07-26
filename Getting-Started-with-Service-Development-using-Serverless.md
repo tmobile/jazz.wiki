@@ -77,5 +77,5 @@ You should be able to see one job per git branch, so that you can quickly check 
 
 ***
 
-![PipeLine](https://github.com/tmobile/jazz-core/blob/master/wiki/images/pipeli```ne.jpg)
+![PipeLine](https://github.com/tmobile/jazz-core/blob/master/wiki/images/pipeline.jpg)
 
