@@ -4,15 +4,14 @@ You can create services of the following service types using the serverless fram
 * Lambda Functions
 * Static Websites
 ## Request for Service Creation
-If you need to get started with creating your 'serverless' services, you can use the self-service portal located at http://serverless.corporat
-e.t-mobile.com/ (Please email ServerlessDev@T-Mobile.com for any help)
+If you need to get started with creating your 'serverless' services, you can use the self-service portal located at http://serverless.corporate.t-mobile.com/ (Please email ServerlessDev@T-Mobile.com for any help)
 On the self-service portal, you will need to provide us the following details:
 Service Type Rest API Lambda Website
-Inputs Domain Name
-Service Name
-Service Description*
-Service Runtime
-Service Owner/Admin (CORP AD ID)
+* Inputs Domain Name
+* Service Name
+* Service Description*
+* Service Runtime
+* Service Owner/Admin (CORP AD ID)
 Domain Name
 Service Name
 Service Description*
