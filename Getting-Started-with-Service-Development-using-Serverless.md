@@ -26,7 +26,7 @@ e.t-mobile.com/ (Please email ServerlessDev@T-Mobile.com for any help)
 On the self-service portal, you will need to provide us the following details:
 ```
 ```
- -------------------------------------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------------------------------------------
 | Service Type 	| Rest API                         	| Lambda                           	| Website                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
@@ -34,7 +34,7 @@ On the self-service portal, you will need to provide us the following details:
 |              	| Service Description*             	| Service Description*             	| Service Description*             	|
 |              	| Service Runtime                  	| Service Runtime                  	| Service Runtime                  	|
 |              	| Service Owner/Admin (CORP AD ID) 	| Service Owner/Admin (CORP AD ID) 	| Service Owner/Admin (CORP AD ID) 	|
- -------------------------------------------------------------------------------------------------------------------------
+ -----------------------------------------------------------------------------------------------------------------------------------
 
 *coming soon
 Click Submit and on successful service creation, you will be provided with a git url (bitbucket) to which you can start committing your
