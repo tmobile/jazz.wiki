@@ -2,30 +2,26 @@
 
 # Framework
 
-```
 Supported Services
 Request for Service Creation
 Development workflow
 Monitoring Build & Deployment status for the service
-```
+
 ## Supported Services
 
-```
 You can create services of the following service types using the serverless framework. This list will continue to grow.
-```
-```
+
 RESTful APIs
 Lambda Functions
 Static Websites
-```
+
 ## Request for Service Creation
 
-```
 If you need to get started with creating your 'serverless' services, you can use the self-service portal located at http://serverless.corporat
 e.t-mobile.com/ (Please email ServerlessDev@T-Mobile.com for any help)
 On the self-service portal, you will need to provide us the following details:
-```
-```
+
+
  -----------------------------------------------------------------------------------------------------------------------------------
 | Service Type 	| Rest API                         	| Lambda                           	| Website                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
@@ -40,10 +36,9 @@ On the self-service portal, you will need to provide us the following details:
 Click Submit and on successful service creation, you will be provided with a git url (bitbucket) to which you can start committing your
 code to.
 The Bitbucket repository will have a pre-loaded template for developing your service.
-```
+
 ## Development workflow
 
-```
 a. At this point, you would have received a git url for your service. Clone the repository locally.
 b. You will have a preloaded template depending on your service type & runtime that you have selected. DON'T MISS - Click here & read more to understand these templates before you start making changes to the code.
 c. Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. Remember that you should always submit your changes to a feature branch; pushing changes to master branch will fail.
@@ -52,15 +47,14 @@ e. Monitor the Jenkins job (see section #4 below) to get the status of the deplo
 f. Once you see expected results for your service (through the process described in #4 below) on the dev environment, you will have to submit a PR (Pull Request) to merge the changes to the master branch to deploy your changes to production. Read How to create a PR if you are new to creating Pull Requests.
 g. After the code gets reviewed by your peers, they need to approve and merge the changes to master which kicks off a production deployment workflow through Jenkins. You can then monitor your job status in Jenkins as described in #4 below.
 h. Note: Production deployment workflow contains an approval stage which requires manual intervention. You might need to closely monitor this workflow and click on approve during before production deployment stage. This approval stage is only active for 5 minutes and if the stage is not approved manually, workflow will fail. You may need to re deploy the service in this case. We are working on sending notifications through email/slack to notify you about this step but it is work in progress at this point of time.
-```
+
 ## Monitoring Build & Deployment status for the service
 
-```
+
 You can find the Jenkins job at https://cld-jenkins.corporate.t-mobile.com/job/Cloud%20API%20Services/
 Search for your service name in this page. Find the status of your build/deployment job for the same by clicking on the git branch to
 which you have committed your changes.
 You should be able to see one job per git branch, so that you can quickly check the status of your changes per branch.
-``````
 
 
 ***
