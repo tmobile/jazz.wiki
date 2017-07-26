@@ -52,9 +52,9 @@ The Bitbucket repository will have a pre-loaded template for developing your ser
 ## Monitoring Build & Deployment status for the service
 
 
-You can find the Jenkins job at https://cld-jenkins.corporate.t-mobile.com/job/Cloud%20API%20Services/
-Search for your service name in this page. Find the status of your build/deployment job for the same by clicking on the git branch to
-which you have committed your changes.
+You can find the Jenkins job at https://cld-jenkins.corporate.t-mobile.com/job/Cloud%20API%20Services/ Search for your service name in this page. Find the status of your build/deployment job for the same by clicking on the git branch to which you have committed your changes.
+
+
 You should be able to see one job per git branch, so that you can quickly check the status of your changes per branch.
 
 
