@@ -17,8 +17,8 @@ Static Websites
 
 ## Request for Service Creation
 
-If you need to get started with creating your 'serverless' services, you can use the self-service portal located at http://serverless.corporate.t-mobile.com/ (Please email ServerlessDev@T-Mobile.com for any help)
-On the self-service portal, you will need to provide us the following details:
+If you need to get started with creating your 'serverless' services, you can use the Jazz self-service portal by installing the Jazz framework and the installation steps are located at https://github.com/tmobile/jazz-core/blob/master/README.md.
+Post installation in the self-service portal, you will need to provide us the following details:
 
 
  -----------------------------------------------------------------------------------------------------------------------------------
@@ -52,7 +52,7 @@ The Bitbucket repository will have a pre-loaded template for developing your ser
 ## Monitoring Build & Deployment status for the service
 
 
-You can find the Jenkins job at https://cld-jenkins.corporate.t-mobile.com/job/Cloud%20API%20Services/ 
+You can find the Jenkins job post the installation setup. 
 
 Search for your service name in this page. Find the status of your build/deployment job for the same by clicking on the git branch to which you have committed your changes.
 
