@@ -1,11 +1,9 @@
-# Service Development using Serverless
+# Service Development using Serverless Framework
 
-# Framework
-
-Supported Services
-Request for Service Creation
-Development workflow
-Monitoring Build & Deployment status for the service
+* Supported Services
+* Request for Service Creation
+* Development workflow
+* Monitoring Build & Deployment status for the service
 
 ## Supported Services
 
