@@ -4,22 +4,21 @@ Templates provided during service creation contains all the required logging uti
 Detailed steps on how to access your logs are provided here. This article explains how to use the logging utility (handler) in your code.
 
 ## Runtime: NodeJs
- --------------------------------------------------------------------
-| **Include the logging util at the start of your code**                | 
-|-------------------------------------------------------------------    |
-| `const logger = require("./components/logger.js"); `                  |
- -------------------------------------------------------------------
 
- --------------------------------------------------------------------
-| **Initialize logger at the start of your function**                | 
-|--------------------------------------------------------------------|
-| `// initialize logger module `                                     |
-| `logger.init(event, context); `                                    |
- -------------------------------------------------------------------
+### Include the logging util at the start of your code
+```
+const logger = require("./components/logger.js");  
+```
 
-### 
+### Initialize logger at the start of your function
+
+```
+// initialize logger module
+logger.init(event, context);
+```
 
 ### Start using the logger in your function
+```
 // your log statements can go like this..
 logger.error('Runtime errors or unexpected conditions.');
 logger.warn('Runtime situations that are undesirable or unexpected, but
@@ -29,27 +28,26 @@ data fetched etc.)');
 logger.verbose('Generally speaking, most lines logged by your
 application should be written as verbose.');
 logger.debug('Detailed information on the flow through the system.');
-
+```
 
 ## Runtime: Java
 
-import org.apache.log4j.Logger;
+### Import the Logger class
 
+```
+import org.apache.log4j.Logger;
+```
+
+### Initialize logger
+
+```
 // initialize logger object at the beginning of your class class
 static final Logger logger = Logger.getLogger(RequestHandler.class);
+```
 
-Include the logging util at the start of your code
+### Start using the logger in your class
 
-Initialize logger at the start of your function
-
-Start using the logger in your function
-
-Import the Logger class
-
-Initialize logger
-
-# Start using the logger in your class
-
+```
 // your log statements can go like this..
 logger.trace("Finer-grained informational events than the DEBUG ");
 logger.info("Interesting runtime events (Eg. connection established,
@@ -60,26 +58,29 @@ logger.debug("Detailed information on the flow through the system.");
 logger.error("Runtime errors or unexpected conditions.");
 logger.fatal("Very severe error events that will presumably lead the
 application to abort");
+```
 
-# Runtime: Python
+## Runtime: Python
 
+### Import the logger module
 
+```
 from components.logger import Logger
+```
+### Initialize logger at the start of your function
 
+```
 # initialize logger module
 logger = Logger(event, context)
+```
 
+### Start using the logger in your code
+
+```
 # your log statements can go like this..
 logger.error('Runtime errors or unexpected conditions.')
 logger.warn('Runtime situations that are undesirable, but not wrong')
 logger.info('Interesting runtime events eg. connection established)')
 logger.verbose('Generally speaking, most log lines should be verbose')
 logger.debug('Detailed information on the flow through the system.')
-
-Start using the logger in your class
-
-Import the logger module
-
-Initialize logger at the start of your function
-
-Start using the logger in your code
+```
