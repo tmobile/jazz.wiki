@@ -32,9 +32,12 @@ The following is a high-level overview of the development life-cycle:
 
 ## Workflow for API Deployment
 
-
+![API Deployment](https://github.com/tmobile/jazz-core/blob/master/wiki/images/APIDeploy_Workflow.jpg)
 
 ## Workflow for Lambda Deployment
 
+![LambdaDeployemnt](https://github.com/tmobile/jazz-core/blob/master/wiki/images/LambdaDeploy_Workflow.jpg)
+
 ## Workflow for Website Deployment
 
+![WebSiteDeployment](https://github.com/tmobile/jazz-core/blob/master/wiki/images/WebSiteDeploy_Workflow.jpg)
