@@ -20,7 +20,7 @@ Post installation in the self-service portal, you will need to provide us the fo
 
 
  -----------------------------------------------------------------------------------------------------------------------------------
-| Service Type 	| Rest API                         	| Lambda                           	| Website                          	|
+| Service Type 	| Rest API                         	| Lambda(Coming soon)                  	| Website(Coming soon)                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
