@@ -1,68 +1,59 @@
 # Understanding Service Types and Templates
 
-```
-Developing an API (Service type - API)
-Defining the API specification
-Working with the Swagger Editor
-Usage of basepath and path for longer URIs
-Deployment Configuration file
-Build Configurations
-Writing Handlers
-Components
-Code Analysis and Validations
-Application Logging
-Developing a Lambda (Service type - Lambda)
-Developing Static Websites (Service type – Static website)
-```
+* Developing an API (Service type - API)
+     * Defining the API specification
+     * Working with the Swagger Editor
+     * Usage of basepath and path for longer URIs
+     * Deployment Configuration file
+     * Build Configurations
+     * Writing Handlers
+     * Components
+     * Code Analysis and Validations
+     * Application Logging
+* Developing a Lambda (Service type - Lambda)
+* Developing Static Websites (Service type – Static website)
+
+
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
 should be having a marker file at the root of the project (it would come as part of the template) which would help Jenkins trigger appropriate workflows
 based on service types.
 
-```
-Service Types Runtime supported Marker file Main Configuration File API deployment file
-```
-```
-API NodeJs, Python, Java build.api deployment-env.yml swagger.json
-```
-```
-Lambda NodeJs, Python, Java build.lambda deployment-env.yml (not applicable)
-```
-```
-Static Website NA build.website deployment-env.yml (not applicable)
-```
+----------------------------------------------------------------------------------------------------------
+| Service Types  | Runtime supported    | Marker file   | Main Configuration File |  API deployment file |
+|----------------|----------------------|---------------|-------------------------|----------------------|
+| API            | NodeJs, Python, Java | build.api     | deployment-env.yml      | swagger.json         |
+| Lambda         | NodeJs, Python, Java | build.lambda  | deployment-env.yml      | N/A                  |
+| Static Website | NA                   | build.website | deployment-env.yml      | N/A                  |
+----------------------------------------------------------------------------------------------------------
+
 ## Developing an API (Service type - API)
 
-## Defining the API specification
+### Defining the API specification
 
-Developing an API starts with defining an API specification using Swagger conventions. The template provides a working sample version of the spec to
-start with, which defines all basic model definitions, mappings required for handling success and failure scenarios, request, response mapping
-templates, CORS header definitions for allowing Cross-site origin calls etc. Swagger spec can be developed in multiple formats like JSON or YAML,
-currently the templates provides one in a JSON format.
+Developing an API starts with defining an API specification using Swagger conventions. The template provides a working sample version of the spec to start with, which defines all basic model definitions, mappings required for handling success and failure scenarios, request, response mapping templates, CORS header definitions for allowing Cross-site origin calls etc. Swagger spec can be developed in multiple formats like JSON or YAML, currently the templates provides one in a JSON format.
 
-A sample version of the specification is available under the folder 'swagger'. Check out the below screenshot for the complete structure of templates for
-each run-time.
+A sample version of the specification is available under the folder 'swagger'. Check out the below screenshot for the complete structure of templates for each run-time.
 
-```
-NodeJS Python Java
-```
+![API Specifications](https://github.com/tmobile/jazz-core/blob/master/wiki/images/APISpec.jpg)
 
-Swagger provides an editor to visualize and make changes to swagger files, there is a hosted version available to use at Swagger Editor. Developer can
-load the swagger specification file from a local folder or import from a uri and there are options to auto generate client code in multiple platforms based
-on each team's specific requirement.
 
-Please check out Swagger documentation to learn more about swagger. A sample version of specification that comes with template is attached below
+Swagger provides an editor to visualize and make changes to swagger files, there is a hosted version available to use at Swagger Editor. Developer can load the swagger specification file from a local folder or import from a uri and there are options to auto generate client code in multiple platforms based on each team's specific requirement.
+
+Please check out [Swagger Documentation](https://swagger.io/getting-started/) to learn more about swagger. 
+
+[Click here ](https://github.com/tmobile/jazz-core/blob/master/wiki/swagger/swagger.json) for a sample version of specification that comes with template.
 
 The sample swagger specification file provided with templates will be having place holders in it and the final file will be auto generated and updated
 based on the deployment environment during the build & deploy process. From a developer point of view, the following are the key place holder fields
 which are of interest. Ideally these fields should not be modified but developer is free to customize some fields for addressing special needs.
 
-{api_deployment_node_title} - This is the title field in swagger and that will be replaced with 'service name' by default from the deployment-env
-configurations file
-{api_host_name} - The host field which is the endpoint where the API will be published. Each environment has different enpoint provided. This will be
-auto populated during the deployment workflow.
-{service_name} – This is paths configuration and by default it will be replaced with 'service name' from the deployment-env configuration file.
-{lambda_function_name} – The uri field which has the name of the lambda function being deployed. This will be auto populated during the deployment
-workflow.
+**{api_deployment_node_title}** - This is the title field in swagger and that will be replaced with 'service name' by default from the deployment-env configurations file.
+
+**{api_host_name}** - The host field which is the endpoint where the API will be published. Each environment has different enpoint provided. This will be auto populated during the deployment workflow.
+
+**{service_name}** – This is paths configuration and by default it will be replaced with 'service name' from the deployment-env configuration file.
+
+**{lambda_function_name}** – The uri field which has the name of the lambda function being deployed. This will be auto populated during the deployment workflow.
 
 Please find below the Swagger-Editor with the sample specification loaded. As you noticed the, the place-holders are replaced with actual values for
 deployment.
