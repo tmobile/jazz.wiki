@@ -93,22 +93,6 @@ path = /service_name
 ```
 And your swagger file should look like this:
 ```
-If you need to use a longer url path to your service (as shown below), you have to keep your path intact but can use basepath variable to get your
-desired longer paths. For example,
-
-```
-Required url = https://cloud-api.corporate.t-mobile.com/api/domain/service_name
-```
-```
-basepath = /api/domain
-```
-
-```
-path = /service_name
-```
-```
-And your swagger file should look like this:
-```
 #### Deployment Configuration file
 
 The deployment configurations are stored in the deployment-env.yml file. This file contains the name of the service being built, the locations where the
