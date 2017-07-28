@@ -39,7 +39,7 @@ The Bitbucket repository will have a pre-loaded template for developing your ser
 ## Development workflow
 
 1. At this point, you would have received a git url for your service. Clone the repository locally.
-1. You will have a preloaded template depending on your service type & runtime that you have selected. DON'T MISS - Click here & read more to understand these templates before you start making changes to the code.
+1. You will have a preloaded template depending on your service type & runtime that you have selected. DON'T MISS - [Click here & read more](https://github.com/tmobile/jazz-core/wiki/Understanding-Service-Types-and-Templates) to understand these templates before you start making changes to the code.
 1. Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. Remember that you should always submit your changes to a feature branch; pushing changes to master branch will fail.
 1. On pushing your changes to a feature branch, a deployment workflow kicks in automatically through Jenkins.
 1. Monitor the Jenkins job (see section #4 below) to get the status of the deployment. The API Service dev url will be displayed in the jenkins job logs.
