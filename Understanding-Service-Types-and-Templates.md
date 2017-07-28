@@ -10,8 +10,8 @@
      * Components
      * Code Analysis and Validations
      * Application Logging
-* Developing a Lambda (Service type - Lambda)_ - (** Coming soon)_
-* Developing Static Websites (Service type – Static website)_ - (** Coming soon)_
+* Developing a Lambda (Service type - Lambda) - (** Coming soon)
+* Developing Static Websites (Service type – Static website) - (** Coming soon)
 
 
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
