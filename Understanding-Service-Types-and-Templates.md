@@ -79,10 +79,13 @@ If the service uses a simple resource path (as shown below), you can specify bas
 below.
 
 ```
-Required url = https://cloud-api.corporate.t-mobile.com/api/service_name
+Required url = https://{PROD_API_KEY}.execute-api.{aws.region}.amazonaws.com/{env}/domain/service_name
 ```
 ```
-basepath = /api
+basepath = /{env}  - which can take the values of dev=Dev Env, stg=Stage Env, prod=Production Env
+```
+```
+domainpath = /domain  - Domain name specified at service creation
 ```
 ```
 path = /service_name
