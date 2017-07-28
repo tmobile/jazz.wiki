@@ -131,53 +131,6 @@ request approved & role created in your AWS account. Ensure that your role conta
 deployment failure for your service.
 
 
-#### Build Configurations
-
-Based on the runtime, there are different configuration files to specify the compile/build dependencies, Unit testing configurations, deployment artifacts
-etc, For example,
-
-package.json – For nodejs runtime. Please check out https://docs.npmjs.com/files/package.json for more info on NPM package handling
-pom.xml – For Java runtime. Please check out https://maven.apache.org/pom.html for more info in Maven build configuration
-requirements.txt – For python runtime. Please check out https://pip.pypa.io/en/stable/user_guide/ for more info on python projects and packaging
-
-#### Writing Handlers
-
-A handler is the main function or method that would get invoked by AWS when the API is being called with valid inputs. The handler will be defined in
-different ways based on the runtime. For example,
-
-index.js – The main handler for NodeJs. It should define a method called 'handler'
-index.py – The main hansdler for Python. It should define a method called 'handler'
-Handler.java – The main handler for Java. It should define a method called 'Handler'
-
-Developers are free to add additional code/ code files as appropriate for implementing their business logic. The templates provides a sample
-implementation of the handler function for each runtime with code explaining how to handle different scenarios like success and error conditions.
-
-```
-For example, NodeJs template provides boilderplate code for handling different types of
-errors which development team can leverage and use it. Swagger json file defines
-mappings already to map these errors to appropriate http error codes at API integration
-layer.
-```
-```
-You can check out Nodejs or other templates as well to understand how the error handling
-is done and how you can extend it to add more functionalities.
-```
-#### Components
-
-The templates have built in components which abstract common utilities like Response formatting, Error handling, Logger, Secret Handling and provide
-Environment variables. These modules are located in the components folder in NodeJS and Python template and same implementation is shown in the
-respective handler functions.
-
-```
-NodeJS Python Java
-```
-##### Default permissions required - Provides write permissions to CloudWatch
-
-##### Logs.
-
-##### NodeJs
-
-
 ### Test Driven Development (TDD)
 
 Templates of both API and Lambda Service Types comes with a few sample unit test cases to leverage on (available in the 'test' folder) and which
@@ -228,7 +181,7 @@ For example:
 
 #### RequestHandler:31 Hello! you have logged this message
 
-### Developing a Lambda (Service type - Lambda)
+### Developing a Lambda (Service type - Lambda) (** Coming soon)
 
 The 'Service Type Lambda' has the same deployment process and template structure as the 'Service Type – API' except the service doesn't do the
 deployment of swagger for API integration layer. So the template will not be having the 'swagger.json' file in it. All other configurations and process
@@ -240,7 +193,7 @@ NodeJS Python Java
 After successful deployment, the Jenkins logs will output the 'ARN' of the Lambda function being deployed in the AWS console. You can check out for
 the complete Jenkins Workflow and life cycle for Lambda at Serverless Services - Development LifeCycle
 
-### Developing Static Websites (Service type – Static website)
+### Developing Static Websites (Service type – Static website)  (** Coming soon)
 
 The Static Website service provides a way to develop static contents in html, deploy it to AWS through the same Jenkins CI/CD process. The workflow
 takes care of uploading the files/resources to S3 buckets, configure Cloud Front distributions and other related configurations. The static website
