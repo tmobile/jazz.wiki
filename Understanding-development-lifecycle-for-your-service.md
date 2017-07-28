@@ -3,7 +3,7 @@
 This document details the life cycle of code for serverless services from development through various deployment stages and environments.
 
 * [Overview](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#overview)
-* Workflow for API Deployment
+* [Workflow for API Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-api-deployment)
 * Workflow for Lambda Deployment (Coming soon)
 * Workflow for Website Deployment (Coming soon)
 
