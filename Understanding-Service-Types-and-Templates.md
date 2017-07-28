@@ -91,8 +91,6 @@ domainpath = /domain  - Domain name specified at service creation
 path = /service_name
 ```
 ```
-And your swagger file should look like this:
-```
 #### Deployment Configuration file
 
 The deployment configurations are stored in the deployment-env.yml file. This file contains the name of the service being built, the locations where the
