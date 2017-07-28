@@ -127,8 +127,7 @@ mainClass – This is specific to Java template. This should be the name of the 
 **iamRoleARN - Your service will assume basic permissions that are required to execute in AWS environment. If you intend your service to do ANY
 special actions in AWS (for example, get list of EC2 instances, send a message to SQS etc.), you have to create a custom IAM role with the desired
 special permissions and add the ARN here. Since this is related to security in AWS, you may need to work with CloudSecOps team and have your
-request approved & role created in tmodevops account. Add us (ServerlessDev@T-Mobile.com) to the request so that we can provide any information
-that they want during role provisioning. Ensure that your role contains the following permissions by default. Not having these permissions might result in
+request approved & role created in tmodevops account. Ensure that your role contains the following permissions by default. Not having these permissions might result in
 deployment failure for your service.
 
 
