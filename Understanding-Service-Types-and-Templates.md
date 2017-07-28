@@ -89,7 +89,7 @@ domainpath = /domain  - Domain name specified at service creation
 ```
 ```
 path = /service_name
-
+```
 
 #### Deployment Configuration file
 
