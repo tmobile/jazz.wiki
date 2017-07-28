@@ -10,21 +10,21 @@
      * Components
      * Code Analysis and Validations
      * Application Logging
-* Developing a Lambda (Service type - Lambda)
-* Developing Static Websites (Service type – Static website)
+* Developing a Lambda (Service type - Lambda) - Coming soon
+* Developing Static Websites (Service type – Static website) - Coming soon
 
 
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
 should be having a marker file at the root of the project (it would come as part of the template) which would help Jenkins trigger appropriate workflows
 based on service types.
 
-----------------------------------------------------------------------------------------------------------
-| Service Types  | Runtime supported    | Marker file   | Main Configuration File |  API deployment file |
-|----------------|----------------------|---------------|-------------------------|----------------------|
-| API            | NodeJs, Python, Java | build.api     | deployment-env.yml      | swagger.json         |
-| Lambda         | NodeJs, Python, Java | build.lambda  | deployment-env.yml      | N/A                  |
-| Static Website | NA                   | build.website | deployment-env.yml      | N/A                  |
-----------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------
+| Service Types  | Runtime supported    | Main Configuration File |  API deployment file |
+|----------------|----------------------|-------------------------|----------------------|
+| API            | NodeJs, Python, Java | deployment-env.yml      | swagger.json         |
+| Lambda         | NodeJs, Python, Java | deployment-env.yml      | N/A                  |
+| Static Website | NA                   | deployment-env.yml      | N/A                  |
+------------------------------------------------------------------------------------------
 
 ## Developing an API (Service type - API)
 
