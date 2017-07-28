@@ -25,7 +25,7 @@ based on service types.
 | * Lambda         | NodeJs, Python, Java | deployment-env.yml      | N/A                  |
 | * Static Website | NA                   | deployment-env.yml      | N/A                  |
 --------------------------------------------------------------------------------------------
-* - coming soon
+"*" "-" coming soon
 ## Developing an API (Service type - API)
 
 ### Defining the API specification
