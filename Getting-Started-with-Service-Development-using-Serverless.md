@@ -1,7 +1,7 @@
 # Service Development using Serverless Framework
 
 * [Supported Services](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#supported-services)
-* Request for Service Creation
+* [Service Creation](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#request-for-service-creation)
 * Development workflow
 * Monitoring Build & Deployment status for the service
 
