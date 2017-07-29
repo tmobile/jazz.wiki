@@ -26,9 +26,10 @@ A custom framework to accelerate the implementation and adoption of Serverless F
 
 # Documentation:
 Please refer to following documentation for more details about the Framework:
-[Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless)
-[Understanding development lifecycle for your service](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service)
-[Understanding Service Types and Templates](https://github.com/tmobile/jazz-core/wiki/Understanding-Service-Types-and-Templates)
-[Log Handler Code snippets](https://github.com/tmobile/jazz-core/wiki/Log-Handler---Code-snippets)
+
+1. [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless)
+1. [Understanding development lifecycle for your service](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service)
+1. [Understanding Service Types and Templates](https://github.com/tmobile/jazz-core/wiki/Understanding-Service-Types-and-Templates)
+1. [Log Handler Code snippets](https://github.com/tmobile/jazz-core/wiki/Log-Handler---Code-snippets)
 
 # Jazz Framework Installation and setup
