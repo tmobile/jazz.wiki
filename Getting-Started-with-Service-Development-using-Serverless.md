@@ -61,16 +61,16 @@ You should be able to see one job per git branch, so that you can quickly check 
 ***
 
 
-![Cloud](https://github.com/tmobile/jazz-core/blob/master/wiki/images/cloud.jpg)
+![Jenkins Server post installation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_at_installation_v1.png)
 
 
 ***
 
 
-![SampleService](https://github.com/tmobile/jazz-core/blob/master/wiki/images/sampleservice.jpg)
+![Jenkins Jobs - Build Java API - stage, prod](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Build_Java_Api_v1.PNG)
 
 
 ***
 
-![PipeLine](https://github.com/tmobile/jazz-core/blob/master/wiki/images/pipeline.jpg)
+![Jenkins Jobs - Build Java API - dev](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Build_Java_Api_Dev_v1.PNG)
 
