@@ -31,6 +31,14 @@ A custom framework to accelerate the implementation and adoption of Serverless F
 3. Authentication Service: User Authentication for Servlerless Services
     * Different adaptors/wrappers to authenticate users with AWS Cognito
 
+# Jazz open source repositories:
+1. [Jazz-core](https://github.com/tmobile/jazz-core)
+   Holds the Framework's core components.
+1. [Jazz-ui](https://github.com/tmobile/jazz-ui)
+   Holds the Framework's Web UI.
+1. [Jazz-installer](https://github.com/tmobile/jazz-installer)
+   Holds the Framework's installer.
+
 # Documentation:
 Please refer to following documentation for more details about the Framework:
 
