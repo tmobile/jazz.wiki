@@ -6,7 +6,9 @@ Jazz is a music genre emerged in the form of independent traditional and popular
 
 _**ZaaS**_ "**_Zero administrative & automated Service_**" – Build applications comprised of Microservices that run in response to events, auto-scale for you, and only charge you when they run.
 
-# Jazz is an open source framework from T-Mobile in collaboration with UST-Global
+# Jazz open source serverless framework 
+Jazz open source serverless framework is from T-Mobile in collaboration with UST-Global.
+
 A custom framework to accelerate the implementation and adoption of Serverless Framework for Applications with Micro API services Architecture with Enterprise CI/CD workflow. Jazz Serverless Framework helps Application Teams focus on functions and not on VM’s or Containers.
 
 1. Jazz Framework helps create Serverless Services followed by Enterprise CI/CD flow for these services.
