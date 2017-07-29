@@ -1,15 +1,16 @@
-# Welcome to the jazz-core wiki!
+# Overview:
+1. [Welcome to the Jazz Serverless Framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
+1. [Jazz open source serverless framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
+1. [Documentation](https://github.com/tmobile/jazz-core/wiki#documentation)
+1. [Jazz Framework Installation and setup](https://github.com/tmobile/jazz-core/wiki#jazz-framework-installation-and-setup)
+
+# Welcome to the Jazz Serverless Framework
 
 Music- The amazing thing about music is that there's a song for every emotion. Can you imagine a world with no music?
 
 Jazz is a music genre emerged in the form of independent traditional and popular musical styles, same way for our project I can say to echo the ….
 
 _**ZaaS**_ "**_Zero administrative & automated Service_**" – Build applications comprised of Microservices that run in response to events, auto-scale for you, and only charge you when they run.
-
-# Overview:
-1. [Jazz open source serverless framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
-1. [Documentation](https://github.com/tmobile/jazz-core/wiki#documentation)
-1. [Jazz Framework Installation and setup](https://github.com/tmobile/jazz-core/wiki#jazz-framework-installation-and-setup)
 
 # Jazz open source serverless framework 
 Jazz open source serverless framework is from T-Mobile in collaboration with UST-Global.
