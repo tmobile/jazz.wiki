@@ -48,3 +48,6 @@ Please refer to following documentation for more details about the Framework:
 1. [Log Handler Code snippets](https://github.com/tmobile/jazz-core/wiki/Log-Handler---Code-snippets)
 
 # Jazz Framework Installation and setup
+Jazz Framework - installation is simple. Please follow the readme documentation (installation documentation).
+
+[Jazz Installer Readme.md](https://github.com/tmobile/jazz-installer/blob/master/README.md)
