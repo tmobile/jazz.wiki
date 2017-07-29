@@ -1,7 +1,9 @@
 Welcome to the jazz-core wiki!
 
 Music- The amazing thing about music is that there's a song for every emotion. Can you imagine a world with no music?
+
 Jazz is a music genre emerged in the form of independent traditional and popular musical styles, same way for our project I can say to echo the ….
+
 _**ZaaS**_ "Zero administrative & automated Service" – Build applications comprised of Microservices that run in response to events, auto-scale for you, and only charge you when they run.
 
 _Jazz is an open source framework from T-Mobile in collaboration with UST-Global_
