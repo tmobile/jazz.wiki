@@ -1,5 +1,5 @@
 # Overview:
-1. [Welcome to the Jazz Serverless Framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
+1. [Welcome to the Jazz Serverless Framework](https://github.com/tmobile/jazz-core/wiki#welcome-to-the-jazz-serverless-framework)
 1. [Jazz open source serverless framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
 1. [Documentation](https://github.com/tmobile/jazz-core/wiki#documentation)
 1. [Jazz Framework Installation and setup](https://github.com/tmobile/jazz-core/wiki#jazz-framework-installation-and-setup)
