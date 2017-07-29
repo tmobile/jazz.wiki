@@ -23,3 +23,8 @@ A custom framework to accelerate the implementation and adoption of Serverless F
     * Services catalog
 3. Authentication Service: User Authentication for Servlerless Services
     * Different adaptors/wrappers to authenticate users with AWS Cognito
+
+# Documentation:
+Please refer to following documentation for more details about the Framework:
+
+# Jazz Framework Installation and setup
