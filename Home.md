@@ -1,1 +1,23 @@
 Welcome to the jazz-core wiki!
+
+Music- The amazing thing about music is that there's a song for every emotion. Can you imagine a world with no music?
+Jazz is a music genre emerged in the form of independent traditional and popular musical styles, same way for our project I can say to echo the ….
+_**ZaaS**_ "Zero administrative & automated Service" – Build applications comprised of Microservices that run in response to events, auto-scale for you, and only charge you when they run.
+
+_Jazz is an open source framework from T-Mobile in collaboration with UST-Global_
+A custom framework to accelerate the implementation and adoption of Serverless Framework for Applications with Micro API services Architecture with Enterprise CI/CD workflow. Jazz Serverless Framework helps Application Teams focus on functions and not on VM’s or Containers.
+
+1. Jazz Framework helps create Serverless Services followed by Enterprise CI/CD flow for these services.
+* Create SCM repository with support for multiple application templates. 
+* Support Multiple programming languages: Java
+* Support multiple VCS: Git
+* Deploy Webhooks to support on-commit deployment of the code
+1. Enterprise CI/CD flow to Deploy Serverless Services: 
+* AWS API gateway configuration templates
+* Deployment of Services: Lambda
+* Orchestration: Automated deployment of Jenkins jobs (defined in the Jenkins Files). 
+* Ongoing custom activity: create Jenkins files for new applications
+* Delete Service –  Services. 
+* Services catalog
+1. Authentication Service: User Authentication for Servlerless Services
+* Different adaptors/wrappers to authenticate users with AWS Cognito
