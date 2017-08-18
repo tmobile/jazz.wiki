@@ -6,12 +6,12 @@
 * [Monitoring Build & Deployment status for the service](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#monitoring-build--deployment-status-for-the-service)
 
 ## Jazz Web Application for Service Creation/Services-Catalog
-Post installation of the Framework, refer to the settings.txt which contains details about the Framework's 
+Post installation of the Framework, refer to the installer created settings.txt - which contains details about the Framework's 
  * Jenkins server URL
  * BitBucket server URL
  * Jazz Web Application server URL
 
-Using the Jazz Web Application server URL (using credentials (jazzuser/Welcome@2Jazz) connect and create new API Services.
+Using the Jazz Web Application server URL (using credentials (jazzuser/Welcome@2Jazz) you could create new API Services.
 
 ## Supported Services
 
