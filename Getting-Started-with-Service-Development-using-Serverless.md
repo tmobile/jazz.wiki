@@ -5,6 +5,14 @@
 * [Development workflow](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#development-workflow)
 * [Monitoring Build & Deployment status for the service](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#monitoring-build--deployment-status-for-the-service)
 
+## Jazz Web Application for Service Creation/Services-Catalog
+Post installation of the Framework, refer to the settings.txt which contains details about the Framework's 
+ * Jenkins server URL
+ * BitBucket server URL
+ * Jazz Web Application server URL
+
+Using the Jazz Web Application server URL (using credentials (jazzuser/Welcome@2Jazz) connect and create new API Services.
+
 ## Supported Services
 
 You can create services of the following service types using the serverless framework. This list will continue to grow.
