@@ -11,7 +11,7 @@ Post installation of the Framework, refer to the installer created settings.txt 
  * BitBucket server URL
  * Jazz Web Application server URL
 
-Using the Jazz Web Application server URL (using credentials (jazzuser/Welcome@2Jazz) you could create new API Services.
+Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview) server URL (using credentials (jazzuser/Welcome@2Jazz) you could create new API Services.
 
 ## Supported Services
 
