@@ -2,7 +2,7 @@
 
 ## Overview
 
-Jazz Framework's Web Application provides Developer API Services Catalog which deployed using the Framework's Create API service UI.
+Jazz Framework's Web Application provides User Interface which displays the Services Catalog (lists of "Developer API Services") that were create, deployed using the Framework's Create API service User Interface.
 
 Note: 
 * Post Installation - the settings.txt file contains the AWS Cloud Front URL for the Jazz Framework - Web Application. 
