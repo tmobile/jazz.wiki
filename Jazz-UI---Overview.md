@@ -21,9 +21,7 @@ Jazz Web Application home page is as follows:
 
 ![Jazz UI Home Page](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_LandingPage.JPG)
 
-User would need to login first to view the Developer API Services catalog. For which user has to click on Login button.
-
-
+User would need to login first to view the Developer API Services catalog. For which user has to click on Login button and login using the above mentioned user credentials.
 
 
 ## Services Catalog Page
