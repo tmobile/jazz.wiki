@@ -8,7 +8,9 @@ Note:
 * Post Installation - the settings.txt file contains the AWS Cloud Front URL for the Jazz Framework - Web Application. 
 * The Web Application's user are created in AWS Cognito and Jazz Framework administrators can add more users as needed.
 * Default user created during installation is as follows
+
           Username: jazzuser
+
           Password: Welcome@2Jazz
 
 ## Home Page
