@@ -71,7 +71,9 @@ Steps to create a Developer API Service
    Click on close button and the screen returns to Service Catalog listing page. The service will be listed soon, if it does not get displayed then please refresh the listings page.
 
   Note: For the new Service, the Framework 
-     * will create a new Repository in BitBucket with the DomainName+ServiceName and 
+
+     * will create a new Repository in BitBucket with the DomainName+ServiceName and
+
      * will deploy the Service into Stage environment automatically using the Enterprise CI/CD process using Jenkins Job.
 
 ## View Service Details
