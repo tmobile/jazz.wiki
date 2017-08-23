@@ -9,27 +9,15 @@
 Post installation of the Framework, refer to the installer created settings.txt - which contains details about the Framework's 
  * Jenkins server URL
 
-   Below is the user credentials to use for Jenkins server
-
-     Username: jenkinsadmin
-     Password: jenkinsadmin
+   User credentials to used for Jazz installed Jenkins server - Username/Password: jenkinsadmin/jenkinsadmin
 
  * BitBucket server URL
 
-   Below is the user credentials to use for BitBucket server
-
-     Username: jenkins1
-
-     Password: jenkinsadmin
+   User credentials to used for Jazz installed BitBucket server - Username/Password: jenkins1/jenkinsadmin
 
  * Jazz Web Application server URL
 
-   Below is the user credentials to use for Jazz UI
-
-     Username: jazzuser
-
-     Password: Welcome@2Jazz
-
+   User credentials to used for Jazz UI - Username/Password: jazzuser/Welcome@2Jazz
 
 Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview) server URL (using credentials (jazzuser/Welcome@2Jazz) you could create new API Services.
 
