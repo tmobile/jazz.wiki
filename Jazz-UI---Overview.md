@@ -4,6 +4,13 @@
 
 Jazz Framework's Web Application provides User Interface which displays the Services Catalog (lists of "Developer API Services") that were create, deployed using the Framework's Create API service User Interface.
 
+* [Home Page](#home-page)
+* [Services Catalog - listings page](#services-catalog-page)
+* [Create Service](#create-service-developer-api-service-page)
+* [View Service Details](#view-service-details)
+* [Delete Service](#delete-service)
+
+
 Note: 
 * Post Installation - the settings.txt file contains the AWS Cloud Front URL for the Jazz Framework - Web Application. 
 * The Web Application's user are created in AWS Cognito and Jazz Framework administrators can add more users as needed.
