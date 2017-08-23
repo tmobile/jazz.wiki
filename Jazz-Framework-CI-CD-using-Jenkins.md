@@ -17,7 +17,7 @@ As soon as the user clicks on "Submit" button in the Jazz-UI Create service scre
 1. Checks-in the files into the repository
 1. Creates a WebHook to trigger the Build Jobs.
 
-![Jazz Jenkins Create Service Job](./images/Jenkins_Create_Service.jpg)
+![Jazz Jenkins Create Service Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service.jpg)
 
 Meanwhile the Service catalog will display the service name in its listing page in the JazzUI (with status Creating). Once Service creation Jenkins Job completes the status will be changed to Active.
 
