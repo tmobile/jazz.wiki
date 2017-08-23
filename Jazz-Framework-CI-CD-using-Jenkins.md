@@ -3,7 +3,8 @@
 Jazz Framework makes use of Jenkins to perform the Enterprise CI/CD DevOps jobs to deploy the Developer Services. First login into Jenkins Server using the user credentials (jenkinsadmin/jenkinsadmin).
 
 * [Create Service](#create-service)
-* [Deploy Service](#build-api-jenkins-job)
+* [Deploy Service - Dev](#build-api-jenkins-job)
+* [Deploy Service - Stage/Prod](#build-api-jenkins-job)
 * [Delete Service](#delete-service)
 
 
@@ -20,8 +21,26 @@ As soon as the user clicks on "Submit" button in the Jazz-UI Create service scre
 
 Meanwhile the Service catalog will display the service name in its listing page in the JazzUI (with status Creating). Once Service creation Jenkins Job completes the status will be changed to Active.
 
+### Deploy Service - Dev
 
-### Build-API Jenkins Job
+Build-Java-Api service the main CI/CD job that builds and deploys the Service into the AWS Platform.
+
+![Jenkins Build API Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_API.jpg)
+
+Note: Currently we support Java runtime only.
+
+1. Checks out the Service's code base
+1. Massage's the code properties files as need to deploy the Service
+1. Builds the service code base (based on Java, NodeJS, Python build scripts)
+1. Deploys of the service into DEV environment will commence
+   * First deploys the service's Lambda service
+   * Deploys the API Gateway service into the Framework's DEV API Gateway
+   * Service's DEV API Gateway End Point URL will be printed/displayed in the Jenkins log.
+     ![Service's DEV API Gateway End Point URL](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service_Stage_API_URL.jpg)
+     _**This Service DEV API End Point URL is to be used as Service URL.**_
+
+
+### Deploy Service - Stage/Production
 
 Build-Java-Api service the main CI/CD job that builds and deploys the Service into the AWS Platform.
 
