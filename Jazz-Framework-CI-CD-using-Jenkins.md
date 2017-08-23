@@ -3,8 +3,8 @@
 Jazz Framework makes use of Jenkins to perform the Enterprise CI/CD DevOps jobs to deploy the Developer Services. First login into Jenkins Server using the user credentials (jenkinsadmin/jenkinsadmin).
 
 * [Create Service](#create-service)
-* [Deploy Service - Dev](#build-api-jenkins-job)
-* [Deploy Service - Stage/Prod](#build-api-jenkins-job)
+* [Deploy Service - Dev](#deploy-service---dev)
+* [Deploy Service - Stage/Prod](#deploy-service---stageproduction)
 * [Delete Service](#delete-service)
 
 
