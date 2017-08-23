@@ -22,7 +22,7 @@ Note:
 
     (Please remember username/password are case sensitive)
 
-* Please refer to [Jazz-Services-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Services-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+* Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
 
 
 ## Home Page
@@ -83,7 +83,7 @@ Steps to create a Developer API Service
 
   * will deploy the Service into Stage environment automatically using the Enterprise CI/CD process using Jenkins Job.
 
-  * Please refer to [Jazz-Services-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Services-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+  * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
 
 ## View Service Details
 
@@ -107,4 +107,4 @@ Finally click on Delete button to delete the service.
 
 The Service deletion will take some time and the status of the service will be changed from Active to Deleting and once the service is removed - the service now will not be listed in the services catalog.
 
-Please refer to [Jazz-Services-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Services-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#delete-service) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
