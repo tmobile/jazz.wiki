@@ -82,7 +82,7 @@ From the Services catalog listing page, please click on the link on "Service Nam
 
 ![Jazz UI - View Service Details](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ViewService.JPG)
 
-The Jazz UI - View Service Details - provides the details of the Service of interest. Most importantly the Service's BitBucket repository is URL is provided for reference.
+The Jazz UI - View Service Details - provides the details of the Service of interest. Most importantly the Service's BitBucket repository URL is provided for reference.
 
 Please refer to Jazz BitBucket Code Repository for more details of a repository.
 
