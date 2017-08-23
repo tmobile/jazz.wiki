@@ -38,8 +38,9 @@ You can create services of the following service types using the serverless fram
 
 ## Request for Service Creation
 
-Post installation in the self-service portal, you will need to provide us the following details:
+To create Developer Serverless Services using Jazz Framework - please refer the [Jazz UI - Create Services steps](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#create-service-developer-api-service-page).
 
+ 1) In essence the input details that is needed is as follows:
 
  -----------------------------------------------------------------------------------------------------------------------------------
 | Service Type 	| Rest API                         	| Lambda(Coming soon)                  	| Website(Coming soon)                          	|
@@ -54,9 +55,15 @@ Post installation in the self-service portal, you will need to provide us the fo
 
 **supports Java currently.
 
-Click Submit and on successful service creation, you will be provided with a git url (bitbucket) to which you can start committing your
-code to.
-The Bitbucket repository will have a pre-loaded template for developing your service.
+ 2) Post Creation of the service the Jenkins Job - [Create service](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) will be called to create the service.
+
+ 3) On successful service creation, you could view your new Service listed in the [Services Catalog Listing page](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#services-catalog-page)
+
+ 4) When you [View the services details](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#view-service-details), you will be provided with a git url (bitbucket) to which you can start committing your code to. 
+
+ 5) The Bitbucket repository will have a pre-loaded template for developing your service. Which is a fully functional service with boiler plate code.
+    Further the service is ready for Developer code changes and commits.
+
 
 ## Development workflow
 
