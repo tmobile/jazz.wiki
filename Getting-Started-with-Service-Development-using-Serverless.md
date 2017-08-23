@@ -12,7 +12,6 @@ Post installation of the Framework, refer to the installer created settings.txt 
    Below is the user credentials to use for Jenkins server
 
      Username: jenkinsadmin
-
      Password: jenkinsadmin
 
  * BitBucket server URL
