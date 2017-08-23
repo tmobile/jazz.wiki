@@ -31,7 +31,7 @@ Static Websites
 
 ## Request for Service Creation
 
-If you need to get started with creating your 'serverless' services, you can use the Jazz self-service portal by installing the Jazz framework and the installation steps are located at https://github.com/tmobile/jazz-core/blob/master/README.md.
+If you need to get started with creating your 'serverless' services, you can use the Jazz self-service portal by installing the Jazz framework and the installation steps are located at https://github.com/tmobile/jazz-installer/blob/master/README.md.
 Post installation in the self-service portal, you will need to provide us the following details:
 
 
@@ -41,8 +41,7 @@ Post installation in the self-service portal, you will need to provide us the fo
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
 |              	| Service Description*             	| Service Description*             	| Service Description*             	|
-|              	| Service Runtime                  	| Service Runtime                  	| Service Runtime                  	|
-|              	| Service Owner/Admin (CORP AD ID) 	| Service Owner/Admin (CORP AD ID) 	| Service Owner/Admin (CORP AD ID) 	|
+|              	| Service Runtime*                  	| Service Runtime*                  	| Service Runtime*                  	|
  -----------------------------------------------------------------------------------------------------------------------------------
 
 *coming soon
