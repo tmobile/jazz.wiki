@@ -20,10 +20,11 @@ Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-
 # Jazz Framework Overview
 
 
-* [Supported Services](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#supported-services)
-* [Service Creation](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#request-for-service-creation)
-* [Development workflow](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#development-workflow)
-* [Monitoring Build & Deployment status for the service](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless#monitoring-build--deployment-status-for-the-service)
+* [Supported Services](#supported-services)
+* [Service Creation](#request-for-service-creation)
+* [Development workflow](#development-workflow)
+* [Service Deletion](#service-deletion)
+* [Monitoring Build & Deployment status for the service](#monitoring-build--deployment-status-for-the-service)
 
 
 ## Supported Services
@@ -73,6 +74,13 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
 1. Once you see expected results for your service (through the process described in #4 below) on the dev environment, you will have to submit a PR (Pull Request) to merge the changes to the master branch to deploy your changes to production. Read How to create a PR if you are new to creating Pull Requests.
 1. After the code gets reviewed by your peers, they need to approve and merge the changes to master which kicks off a production deployment workflow through Jenkins. You can then monitor your job status in Jenkins as described in #4 below.
 1. Note: [Production deployment workflow](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#deploy-service---stageproduction) contains an approval stage which requires manual intervention. You might need to closely monitor this workflow and click on approve during before production deployment stage. This approval stage is only active for 5 minutes and if the stage is not approved manually, workflow will fail. You may need to re deploy the service in this case. The API Service stage & prod urls will be displayed in the jenkins job logs.
+
+## Service Deletion
+
+To delete a service, 
+
+1. In Jazz UI's services catalog and then click on "Service Name" to [view service details](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#view-service-details).
+1. [Delete the Service](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#delete-service)
 
 ## Monitoring Build & Deployment status for the service
 
