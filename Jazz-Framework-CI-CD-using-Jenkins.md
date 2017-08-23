@@ -25,7 +25,7 @@ Meanwhile the Service catalog will display the service name in its listing page 
 
 Build-Java-Api service the main CI/CD job that builds and deploys the Service into the AWS Platform.
 
-![Jenkins Build API Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_API.jpg)
+![Jenkins Build API Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_API_Dev.jpg)
 
 Note: Currently we support Java runtime only.
 
