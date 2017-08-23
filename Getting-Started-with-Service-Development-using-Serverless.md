@@ -19,7 +19,7 @@ Post installation of the Framework, refer to the installer created settings.txt 
 
    User credentials to used for Jazz UI - Username/Password: jazzuser/Welcome@2Jazz
 
-Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview) server URL (using credentials (jazzuser/Welcome@2Jazz) you could create new API Services.
+Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview) server URL you could create new API Services.
 
 ## Supported Services
 
