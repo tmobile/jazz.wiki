@@ -15,6 +15,9 @@ Note:
 
     (Please remember username/password are case sensitive)
 
+* Please refer to [Jazz-Services-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Services-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+
+
 ## Home Page
 
 Jazz Web Application home page is as follows:
@@ -71,4 +74,24 @@ Steps to create a Developer API Service
      * will create a new Repository in BitBucket with the DomainName+ServiceName and 
      * will deploy the Service into Stage environment automatically using the Enterprise CI/CD process using Jenkins Job.
 
-Please refer to [Jazz-Services-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Services-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+## View Service Details
+
+From the Services catalog listing page, please click on the link on "Service Name" of interest which will display the Service's details page as shown below:
+
+![Jazz UI - View Service Details](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ViewService.JPG)
+
+The Jazz UI - View Service Details - provides the details of the Service of interest. Most importantly the Service's BitBucket repository is URL is provided for reference.
+
+Please refer to Jazz BitBucket Code Repository for more details of a repository.
+
+## Delete Service 
+
+From the Service's details page, please click on the button on "Delete Service" to delete the displayed service and a popup screen comes up to confirm the deletion of the service, as shown below:
+
+![Delete Service Confirmation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_DeleteService_Confirmation.JPG)
+
+Delete Button will be enabled after provide the service name in the textbox.
+
+Finally click on Delete button to delete the service.
+
+The Service deletion will take some time and the status of the service will be changed from Active to Deleting and once the service is removed - the service now will not be listed in the services catalog.
