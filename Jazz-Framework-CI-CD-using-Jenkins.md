@@ -58,7 +58,8 @@ Note: Currently we support Java runtime only.
      ![Service's Stage API Gateway End Point URL](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service_Stage_API_URL.jpg)
      _**This Service Stage API End Point URL is to be used as Service URL.**_
 
-1. Prompts/Waits for User input - whether to promote the code to production. 
+1. **Production Deployment Stage**
+   Prompts/Waits for User input - whether to promote the code to production. 
    * If yes then the Service will be deployed to production. 
    * Follows the same process as Deployment of the service into Stage.
    * Once Production service is deployed the Production End Point URL will be printed/displayed in the Jenkins log.
