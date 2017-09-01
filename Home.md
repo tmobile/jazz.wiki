@@ -20,11 +20,6 @@ This product is from T-Mobile in collaboration with UST-Global.
 4. Logging
     * Collects logs from API Gateway & functions and pushes them to a centralized log repository.
 
-# Jazz open source repositories:
-1. [jazz-core](https://github.com/tmobile/jazz-core)
-   Code for framework's core components.
-1. [jazz-installer](https://github.com/tmobile/jazz-installer)
-   Code for framework's installer.
 
 # Documentation:
 Please refer to the following documentation for more details about the framework:
@@ -38,3 +33,10 @@ Please refer to the following documentation for more details about the framework
 Jazz framework's installation is simplified so that it is easy to deploy in your cloud (AWS). Please follow the instructions in README below.
 
 [Jazz Installer Readme.md](https://github.com/tmobile/jazz-installer/blob/master/README.md)
+
+
+# Jazz open source repositories:
+1. [jazz-core](https://github.com/tmobile/jazz-core)
+   Code for framework's core components.
+1. [jazz-installer](https://github.com/tmobile/jazz-installer)
+   Code for framework's installer.
