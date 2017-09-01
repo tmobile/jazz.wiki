@@ -1,7 +1,7 @@
 # Overview:
 1. [Introduction - Jazz open source serverless framework](https://github.com/tmobile/jazz-core/wiki#jazz-open-source-serverless-framework)
 1. [Documentation](https://github.com/tmobile/jazz-core/wiki#documentation)
-1. [Installation and Setup](https://github.com/tmobile/jazz-core/wiki#jazz-framework-installation-and-setup)
+1. [Installation and Setup](https://github.com/tmobile/jazz-core/wiki#installation-and-setup)
 
 # Introduction - Jazz open source serverless framework 
 Jazz is a custom open source serverless framework to accelerate the adoption of serverless architectures for your applications. Jazz helps teams focus on business logic/code instead of managing infrastructure required for deploying their applications.
