@@ -8,17 +8,23 @@ Jazz is a custom open source serverless framework to accelerate the adoption of 
 
 This product is from T-Mobile in collaboration with UST-Global.
 
-1. Jazz helps your teams to quickly create serverless services
-    * Creates SCM repository with well-defined code templates.
-    * Supports multiple programming languages: Java (Coming soon - Python, NodeJs)
-    * Deploy webhooks that triggers CI/CD workflows.
+1. Jazz helps your teams to quickly create serverless services!
+    * Create your first API/Function/Static Website within couple of minutes. You can avoid following complex instructions provided by cloud provider(s) to create a simple API! Instead, use your time for adding more awesomeness to your code/application
+2. Focus on your code!
+    * Jazz bundles all the best practices into well-defined 'code templates' and pushes into your SCM tool like bitbucket so that you can avoid starting from scratch all over again
+    * Supports multiple programming languages: Java (Coming soon - Python, NodeJs & C#)
+    * Deploys webhooks into your code repositories that triggers CI/CD workflows.
 2. Built-in CI/CD to deploy your services in minutes
     * Commit hooks triggers workflows in build system (Jenkins)
     * 'CI/CD as code' using Jenkins pipelines
-3. User authentication
+    * Deploy your code changes to Production in minutes
+3. User authentication & Security
     * Currently supports AWS Cognito for user authentication.
+    * Streamlined security model so that you won't miss adding security controls to your the services.
 4. Logging
-    * Collects logs from API Gateway & functions and pushes them to a centralized log repository.
+    * Collects logs from several serverless services from cloud providers and pushes them to a centralized log repository (like Elasticsearch).
+5. Plug n Play
+    * Easily plug new components and integration points and remove unwanted components as you wish. Easily integrate components as per your enterprise requirements. Want to replace Elasticseach with Splunk for log monitoring? - Go for it!!
 
 
 # Documentation:
