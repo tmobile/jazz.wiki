@@ -1,110 +1,98 @@
-# Jazz Framework - Web Application
+# Jazz - UI
 
 ## Overview
 
-Jazz Framework's Web Application provides User Interface which displays the Services Catalog (lists of "Developer API Services") that were create, deployed using the Framework's Create API service User Interface.
+Jazz framework's web application provides user interface for service creation & management. 
 
 * [Home Page](#home-page)
-* [Services Catalog - listings page](#services-catalog-page)
-* [Create Service](#create-service-developer-api-service-page)
+* [Service Catalog](#service-catalog)
+* [Create Service](#create-service)
 * [View Service Details](#view-service-details)
 * [Delete Service](#delete-service)
 
 
 Note: 
-* Post Installation - the settings.txt file contains the AWS Cloud Front URL for the Jazz Framework - Web Application. 
-* The Web Application's user are created in AWS Cognito and Jazz Framework administrators can add more users as needed.
+* Post Installation - Once the installation is complete, url to Jazz UI can be found in settings.txt (Look for AWS Cloud Front URL) 
+* For this developer preview, user credentials required for you to login into Jazz UI are created in AWS Cognito.
 * Default user created during installation is as follows
-
-    Username: jazzuser
-
-    Password: Welcome@2Jazz
-
+    Username: _jazzuser_
+    Password: _Welcome@2Jazz_
     (Please remember username/password are case sensitive)
-
-* Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+* Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to more about workflows behind service creation/deletion/deployments.
 
 
 ## Home Page
 
-Jazz Web Application home page is as follows:
+Jazz UI - Home Page:
 
 ![Jazz UI Home Page](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_LandingPage.JPG)
 
-User would need to login first to view the Developer API Services catalog. For which user has to click on Login button and login using the above mentioned user credentials.
+Please login using the credentials provided above. After successful login, you will see the the dashboard page with service catalog.
 
 
-## Services Catalog Page
+## Service Catalog
 
-After successful Login - user is routed to the Landing page (Services Catalog page) as shown below:
-* Shows the list of API Services that were created using this Framework
-* User could view the details of the service by clicking on the "service name" link
+After successful Login - user is taken to the dashboard (services catalog) as shown below:
+* Shows the list of services that were created using this framework
+* User can view the details of the service by clicking on the "service name" link
 * User can create new services by clicking on the "Create Service" button
 
 ![Jazz Developer API Services Catalog](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ServicesCatalog.JPG)
 
 
-## Create Service (Developer API Service) Page
+## Create Service
 
-To Create a new Developer API service - please click on "Create Service" button.
+To create a new service - please click on "Create Service" button.
 
-User can create a combination of API Services, Lambda functions and a Web Application. Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless) for more details.
+User can create a service of the following service types - APIs, Functions (coming soon) and Static Websites (coming soon). Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless) for more details.
 
 
 ![Create Service - Jazz Developer API Service](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_CreateService.JPG)
 
-Steps to create a Developer API Service
+Steps to create a new service:
 
-1) Choose the type of service you want to create: API, Lambda, WebSite 
+1) Choose the type of service you want to create: API, Lambda (function), Website (we currently support only API; Lambda and website are coming soon)
 
-     Note: we currently support API. (Lambda and WebSite are coming soon.)
+2) Choose the platform (we currently support only AWS)
 
-2) Choose the platform (currently we support only AWS)
+3) Choose the runtime: nodejs, java, python (we currently support only java; nodjs and python are coming soon)
 
-3) Choose the runtime: NodeJS, Java, Python
+4) Provide service name
 
-     Note: we currently support Java. (NodeJS/Python are coming soon.)
+5) Provide domain name
 
-4) Provide Service Name
+6) Jazz checks if any service is already available with the given combination of domain & service. A new service is allowed to be created only when they are available.
 
-5) Provide Domain Name
+7) Click on 'Submit' button to create your service!
 
-   Jazz Framework checks if any service is already available with Domain+Service name combination.
+8) Once the service is successfully created, click on close button and the screen returns to service catalog page. The service will be listed soon, if it does not get displayed then please refresh the page.
 
-   Once a unique service name is provided - the submit button will be enabled.
+  Note: For the new service, Jazz
 
-6) Finally click on submit button to create the service of interest.
+  * creates a new repository in BitBucket
 
-   Click on close button and the screen returns to Service Catalog listing page. The service will be listed soon, if it does not get displayed then please refresh the listings page.
+  * will deploy the service into stage environment automatically using the CI/CD workflow within Jenkins.
 
-  Note: For the new Service, the Framework 
-
-  * will create a new Repository in BitBucket with the DomainName+ServiceName and
-
-  * will deploy the Service into Stage environment automatically using the Enterprise CI/CD process using Jenkins Job.
-
-  * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+  * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) to know more on how Jenkins orchestrates the deployment of these services.
 
 ## View Service Details
 
-From the Services catalog listing page, please click on the link on "Service Name" of interest which will display the Service's details page as shown below:
+From the service catalog page, please click on the link on a service of interest which would take you to the service detail page as shown below:
 
 ![Jazz UI - View Service Details](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ViewService.JPG)
 
-The Jazz UI - View Service Details - provides the details of the Service of interest. Most importantly the Service's BitBucket repository URL is provided for reference.
-
-Please refer to Jazz BitBucket Code Repository for more details of a repository.
+Service details page  provides the details of the service. Most importantly, service's BitBucket repository URL is provided for reference.
 
 ## Delete Service 
 
-From the Service's details page, please click on the button on "Delete Service" to delete the displayed service and a popup screen comes up to confirm the deletion of the service, as shown below:
+* To delete a service, click the button "Delete Service" on the service details page. Please provide the service name again in the popup as shown below to confirm the deletion:
 
 ![Delete Service Confirmation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_DeleteService_Confirmation.JPG)
 
-Delete Button will be enabled after provide the service name in the textbox.
+* Delete button will be enabled after you provide the service name in the textbox.
 
-Finally click on Delete button to delete the service.
+* Click on Delete button to delete the service.
 
-The Service deletion will take some time and the status of the service will be changed from Active to Deleting and once the service is removed - the service now will not be listed in the services catalog.
+* Service deletion will take few minutes and the status of the service will be changed to reflect the current state of the service. 
 
-Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#delete-service) to know more on how Jenkins JOBs orchestrates the deployment of the Developer Services.
+Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#delete-service) to know more on how Jenkins orchestrates the deletion of these services.
