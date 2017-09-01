@@ -81,7 +81,7 @@ From the service catalog page, please click on the link on a service of interest
 
 ![Jazz UI - View Service Details](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ViewService.JPG)
 
-Service details page  provides the details of the service. Most importantly, service's BitBucket repository URL is provided for reference.
+Service details page provides the details of the service. Most importantly, service's BitBucket repository URL is provided for reference.
 
 ## Delete Service 
 
