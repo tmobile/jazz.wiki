@@ -46,7 +46,7 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
-|              	| Service Description*             	| Service Description             	| Service Description*             	|
+|              	| Service Description*             	| Service Description             	| Service Description             	|
 |              	| Service Runtime**                  	| Service Runtime                  	| Service Runtime                  	|
  -----------------------------------------------------------------------------------------------------------------------------------
 
