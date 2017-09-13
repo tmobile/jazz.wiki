@@ -42,12 +42,12 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
  1) In essence the input details that is needed is as follows:
 
  -----------------------------------------------------------------------------------------------------------------------------------
-| Service Type 	| Rest API                         	| Lambda(Coming soon)                  	| Website(Coming soon)                          	|
+| Service Type 	| Rest API                         	| Lambda*                  	| Website*                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
-|              	| Service Description*             	| Service Description*             	| Service Description*             	|
-|              	| Service Runtime**                  	| Service Runtime*                  	| Service Runtime*                  	|
+|              	| Service Description*             	| Service Description             	| Service Description*             	|
+|              	| Service Runtime**                  	| Service Runtime                  	| Service Runtime                  	|
  -----------------------------------------------------------------------------------------------------------------------------------
 
 *coming soon
