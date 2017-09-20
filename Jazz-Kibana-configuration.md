@@ -18,10 +18,6 @@ Jazz uses Elastic search with Kibana to view the Jazz Applications logs.
 
 1) Change the Index or Pattern
 
-Under section "Index name or pattern" in the text box with default value "logstash-*", replace the default text with "applicationlogs"
-
-2) Change the Index or Pattern
-
 Under section "Index name or pattern" in the text box with default value "logstash-*", replace the default text with "applicationlogs". As you change the text box content, you would see submit button enabled. 
 
 ![AWS Kibana Change Index or Pattern ](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Kibana_Index_Pattern_sc2.JPG)
@@ -31,7 +27,7 @@ Now click on Submit button.
 ![AWS Kibana on submit ](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Kibana_Index_Pattern_sc3.JPG)
 
 
-3) Finally click on Discovery tab on the top and you would see the logs as below:
+2) Finally click on Discovery tab on the top and you would see the logs as below:
 
 ![AWS Kibana Discover logs](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Kibana_Index_Pattern_sc4.JPG)
 
