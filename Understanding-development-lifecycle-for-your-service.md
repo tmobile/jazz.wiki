@@ -4,8 +4,8 @@ This document details the life cycle of code for serverless services from develo
 
 * [Overview](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#overview)
 * [Workflow for API Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-api-deployment)
-* [Workflow for Lambda Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-lambda-deployment-coming-soon) (Coming soon)
-* [Workflow for Website Deployment ](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-website-deployment-coming-soon) (Coming soon)
+* [Workflow for Lambda Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-lambda-deployment)
+* [Workflow for Website Deployment ](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-website-deployment)
 
 ## Overview
 
@@ -34,10 +34,10 @@ The following is a high-level overview of the development life-cycle:
 
 ![API Deployment](https://github.com/tmobile/jazz-core/blob/master/wiki/images/APIDeploy_Workflow.jpg)
 
-## Workflow for Lambda Deployment (Coming soon)
+## Workflow for Lambda Deployment
 
 ![LambdaDeployemnt](https://github.com/tmobile/jazz-core/blob/master/wiki/images/LambdaDeploy_Workflow.jpg)
 
-## Workflow for Website Deployment (Coming soon)
+## Workflow for Website Deployment
 
 ![WebSiteDeployment](https://github.com/tmobile/jazz-core/blob/master/wiki/images/WebSiteDeploy_Workflow.jpg)
