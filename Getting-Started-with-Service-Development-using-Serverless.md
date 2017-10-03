@@ -42,17 +42,14 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
  1) In essence the input details that is needed is as follows:
 
  -----------------------------------------------------------------------------------------------------------------------------------
-| Service Type 	| Rest API                         	| Lambda*                  	| Website*                          	|
+| Service Type 	| Rest API                         	| Lambda                  	| Website                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
-|              	| Service Description*             	| Service Description             	| Service Description             	|
-|              	| Service Runtime**                  	| Service Runtime                  	| Service Runtime                  	|
+|              	| Service Description             	| Service Description             	| Service Description             	|
+|              	| Service Runtime                  	| Service Runtime                  	| Service Runtime                  	|
  -----------------------------------------------------------------------------------------------------------------------------------
 
-*coming soon
-
-**supports Java currently.
 
  2) Jenkins Job - [Create service](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) will be called to create the service.
 
