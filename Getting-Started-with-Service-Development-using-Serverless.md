@@ -105,5 +105,5 @@ You should be able to see one job per git branch, so that you can quickly check 
 
 ***
 
-![Jenkins Jobs - Build Java API - dev](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Build_Java_Api_Dev_v1.PNG)
+![Jenkins Jobs - Build Java API - dev](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_Pack_Lambda_Dev_v1.png)
 
