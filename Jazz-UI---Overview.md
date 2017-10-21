@@ -44,34 +44,34 @@ After successful Login - user is taken to the dashboard (services catalog) as sh
 
 To create a new service - please click on "Create Service" button.
 
-User can create a service of the following service types - APIs, Functions (coming soon) and Static Websites (coming soon). Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless) for more details.
+User can create a service of the following service types - APIs, Functions and Static Websites. Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless) for more details.
 
 
 ![Create Service - Jazz Developer API Service](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_CreateService.JPG)
 
 Steps to create a new service:
 
-1) Choose the type of service you want to create: API, Lambda (function), Website (we currently support only API; Lambda and website are coming soon)
+1) Choose the type of service you want to create: API, Lambda (function), Website
 
 2) Choose the platform (we currently support only AWS)
 
-3) Choose the runtime: nodejs, java, python (we currently support only java; nodjs and python are coming soon)
+3) Choose the runtime: nodejs, java or python
 
 4) Provide service name
 
-5) Provide domain name
+5) Provide namespace
 
-6) Jazz checks if any service is already available with the given combination of domain & service. A new service is allowed to be created only when they are available.
+6) Jazz checks if any service is already available with the given combination of namespace & service. A new service is allowed to be created only when it is available.
 
 7) Click on 'Submit' button to create your service!
 
-8) Once the service is successfully created, click on close button and the screen returns to service catalog page. The service will be listed soon, if it does not get displayed then please refresh the page.
+8) Once the service is successfully created, click on close button and the screen returns to service catalog page. The service will be listed soon & if it does not get displayed, please refresh the page.
 
-  Note: For the new service, Jazz
+  Note: For a new service, Jazz
 
   * creates a new repository in BitBucket
 
-  * will deploy the service into stage environment automatically using the CI/CD workflow within Jenkins.
+  * will deploy the service into the environment automatically using the CI/CD workflow in Jenkins.
 
   * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) to know more on how Jenkins orchestrates the deployment of these services.
 
