@@ -1,6 +1,6 @@
 # Overview
 
-To start creating your 'serverless' services by using the Jazz Framework, use the "Jazz self-service portal" to start creating your services, for which you can start by installing the Jazz framework and the installation steps are located at https://github.com/tmobile/jazz-installer/blob/master/README.md.
+You can start creating your 'serverless' services by using the "Jazz self-service portal". If you haven't already, install the Jazz framework by following instructions [here](https://github.com/tmobile/jazz-installer/blob/master/README.md).
 
 Post installation of the Framework, refer to the installer created settings.txt - which contains details about the Framework's 
  * Jenkins server URL
