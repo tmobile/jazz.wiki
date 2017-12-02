@@ -2,21 +2,6 @@
 
 You can start creating your 'serverless' services by using the "Jazz self-service portal". If you haven't already, install the Jazz framework by following instructions [here](https://github.com/tmobile/jazz-installer/blob/master/README.md).
 
-Post installation of the Framework, refer to the installer created settings.txt - which contains details about the Framework's 
- * Jenkins server URL
-
-   User credentials to used for Jazz installed Jenkins server - Username/Password: jenkinsadmin/jenkinsadmin
-
- * BitBucket server URL
-
-   User credentials to used for Jazz installed BitBucket server - Username/Password: jenkins1/jenkinsadmin
-
- * Jazz Web Application server URL
-
-   User credentials to used for Jazz UI - Username/Password: jazzuser/Welcome@2Jazz
-
-Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview) server URL you could create new API Services.
-
 # Jazz Framework Overview
 
 
@@ -29,11 +14,11 @@ Using the [Jazz Web Application](https://github.com/tmobile/jazz-core/wiki/Jazz-
 
 ## Supported Services
 
-You can create services of the following service types using the serverless framework. This list will continue to grow.
+You can create services of the following types using Jazz framework. 
 
 * RESTful APIs
-* Lambda Functions (coming soon)
-* Static Websites (coming soon)
+* Lambda Functions
+* Static Websites
 
 ## Request for Service Creation
 
@@ -44,7 +29,7 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
  -----------------------------------------------------------------------------------------------------------------------------------
 | Service Type 	| Rest API                         	| Lambda                  	| Website                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
-| Inputs       	| Domain Name                      	| Domain Name                      	| Domain Name                      	|
+| Inputs       	| Namespace Name                      	| Namespace Name                      	| Namespace Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
 |              	| Service Description             	| Service Description             	| Service Description             	|
 |              	| Service Runtime                  	| Service Runtime                  	| Service Runtime                  	|
@@ -53,11 +38,11 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
 
  2) Jenkins Job - [Create service](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) will be called to create the service.
 
- 3) On successful service creation, you could view your new Service listed in the [Services Catalog Listing page](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#services-catalog-page)
+ 3) On successful service creation, you could view your new service listed in the [services catalog page](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#services-catalog-page)
 
- 4) When you [View the services details](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#view-service-details), you will be provided with a git url (bitbucket) to which you can start committing your code to.
+ 4) When you [view the services details](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#view-service-details), you will be provided with a link to the repository tied to your service. 
 
- 5) The Bitbucket repository will have a pre-loaded template for developing your service. Which is a fully functional service with boiler plate code and ready for Developer code changes and commits.
+ 5) Your service repository comes with a pre-loaded template for developing your service. You can start committing code and every push to origin will trigger a deployment to update your service.
 
 
 ## Development workflow
