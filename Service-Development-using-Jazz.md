@@ -1,16 +1,14 @@
 # Overview
 
-You can start creating your 'serverless' services by using the "Jazz self-service portal". If you haven't already, install the Jazz framework by following instructions [here](https://github.com/tmobile/jazz-installer/blob/master/README.md).
+You can start creating your 'serverless' services using the Jazz self-service portal. If you haven't already, install the Jazz framework by following instructions [here](https://github.com/tmobile/jazz-installer/blob/master/README.md).
 
 # Jazz Framework Overview
-
 
 * [Supported Services](#supported-services)
 * [Service Creation](#request-for-service-creation)
 * [Development workflow](#development-workflow)
 * [Service Deletion](#service-deletion)
 * [Monitoring Build & Deployment status for the service](#monitoring-build--deployment-status-for-the-service)
-
 
 ## Supported Services
 
@@ -47,9 +45,9 @@ To create Developer Serverless Services using Jazz Framework - please refer the 
 
 ## Development workflow
 
-1. At this point, you would have received a git url for your service. Clone the repository locally.
+1. Clone the service repository on your machine.
 1. You will have a preloaded template depending on your service type & runtime that you have selected. DON'T MISS - [Click here & read more](https://github.com/tmobile/jazz-core/wiki/Understanding-Service-Types-and-Templates) to understand these templates before you start making changes to the code.
-1. Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. Remember that you should always submit your changes to a feature branch; pushing changes to master branch will fail.
+1. Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. Remember that you should always submit your changes to a feature branch; The installer, by default, will reject any push to master branch.
 1. On pushing your changes to a feature branch, a deployment workflow kicks in automatically through Jenkins.
 1. Monitor the [jenkins job](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#deploy-service---dev) to get the status of the deployment. The API Service dev url will be displayed in the Jenkins job logs.
 1. Once you see expected results for your service (through the process described in #4 below) on the dev environment, you will have to submit a PR (Pull Request) to merge the changes to the master branch to deploy your changes to production. Read How to create a PR if you are new to creating Pull Requests.
