@@ -13,11 +13,8 @@ Jazz framework's web application provides user interface for service creation & 
 
 Note: 
 * Post Installation - Once the installation is complete, url to Jazz UI can be found in settings.txt (Look for AWS Cloud Front URL) 
-* For this developer preview, user credentials required for you to login into Jazz UI are created in AWS Cognito.
-* Default user created during installation is as follows
-    Username: _jazzuser_
-    Password: _Welcome@2Jazz_
-    (Please remember username/password are case sensitive)
+* User credentials required for you to login into Jazz UI are created in AWS Cognito.
+* User name and password for login would have been made available during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
 * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to more about workflows behind service creation/deletion/deployments.
 
 
@@ -65,7 +62,7 @@ Steps to create a new service:
 
 7) Click on 'Submit' button to create your service!
 
-8) Once the service is successfully created, click on close button and the screen returns to service catalog page. The service will be listed soon & if it does not get displayed, please refresh the page.
+8) Once the service is successfully created, click on "Done" button and the screen returns to service catalog page where you would see your new service.
 
   Note: For a new service, Jazz
 
@@ -77,15 +74,15 @@ Steps to create a new service:
 
 ## View Service Details
 
-From the service catalog page, please click on the link on a service of interest which would take you to the service detail page as shown below:
+From the service catalog page, please click on the service which would take you to the service details page as shown below:
 
 ![Jazz UI - View Service Details](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ViewService.JPG)
 
-Service details page provides the details of the service. Most importantly, service's BitBucket repository URL is provided for reference.
+Service details page provides the details of the service. You will find a link to the repository where the template files are available for further development.
 
 ## Delete Service 
 
-* To delete a service, click the button "Delete Service" on the service details page. Please provide the service name again in the popup as shown below to confirm the deletion:
+* To delete a service, click the button "Delete Service" on the service details page. Please confirm the service name in the popup as shown below to confirm deletion:
 
 ![Delete Service Confirmation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_DeleteService_Confirmation.JPG)
 
