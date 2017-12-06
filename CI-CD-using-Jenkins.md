@@ -3,12 +3,12 @@
 Jazz Framework uses Jenkins as the CI/CD platform to deploy Jazz Services. Login into Jenkins Server using the credentials you provided during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status). 
 
 * [Create Service](#create-service)
-* [Deploy Service - Dev](#deploy-service)
+* [Deploy Service](#deploy-service)
 * [Delete Service](#delete-service)
 
 ### Create-Service
 
-When user creates a new service, Jenkins "create-service" job is triggered for build and deployment. This job will: 
+When user creates a new service, Jenkins _create-service_ job is triggered for build and deployment. This job will: 
 
 1. Checkout the corresponding {type}-template-{runtime} from Jazz. For example if the user creates API using nodejs the Jenkins job will checkout api-template-nodejs from your local installed repo. 
 1. Create a new repository for your service.
