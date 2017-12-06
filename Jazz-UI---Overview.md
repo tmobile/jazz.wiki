@@ -11,8 +11,7 @@ Jazz framework's web application provides user interface for service creation & 
 
 Note: 
 * Once the installation is complete, url to Jazz UI along with credentials to login would have been made available during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
-* Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to more about workflows behind service creation/deletion/deployments.
-
+* Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins) to learn more about the workflows behind service creation, service deletion and deployments.
 
 ## Home Page
 
@@ -37,7 +36,7 @@ After successful Login - user is taken to the dashboard (services catalog) as sh
 
 To create a new service - please click on "Create Service" button.
 
-User can create a service of the following service types - APIs, Functions and Static Websites. Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz-core/wiki/Getting-Started-with-Service-Development-using-Serverless) for more details.
+User can create a service of the following service types - APIs, Functions and Static Websites. Please refer to [Getting Started with Service Development using Serverless](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz) for more details.
 
 
 ![Create Service - Jazz Developer API Service](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_CreateService.JPG)
@@ -62,7 +61,7 @@ Steps to create a new service:
 
   * will deploy the service into the environment automatically using the CI/CD workflow in Jenkins.
 
-  * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#create-service) to know more on how Jenkins orchestrates the deployment of these services.
+  * Please refer to [CI-CD-using-Jenkins](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins#create-service) to know more on how Jenkins orchestrates the deployment of these services.
 
 ## View Service Details
 
