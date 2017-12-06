@@ -1,4 +1,4 @@
-# Understanding Service Types and Templates
+# Service Types and Templates
 
 * Developing an API (Service type - API)
      * Defining the API specification
