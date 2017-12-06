@@ -1,6 +1,6 @@
 # Overview
 
-Jazz Framework makes use of Jenkins to perform the Enterprise CI/CD DevOps jobs to deploy the Developer Services. First login into Jenkins Server using the user credentials (jenkinsadmin/jenkinsadmin).
+Jazz Framework uses Jenkins as the CI/CD platform to deploy Jazz Services. Login into Jenkins Server using the credentials you provided during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status). 
 
 * [Create Service](#create-service)
 * [Deploy Service - Dev](#deploy-service---dev)
@@ -10,69 +10,28 @@ Jazz Framework makes use of Jenkins to perform the Enterprise CI/CD DevOps jobs 
 
 ### Create-Service
 
-As soon as the user clicks on "Submit" button in the Jazz-UI Create service screen, this "create-service" job will be triggered in the Jenkins to
+When user creates a new service, Jenkins "create-service" job is triggered for build and deployment. This job will: 
 
-1. Checkout the Service's Template and massage the content
-1. Then create a repository in BitBucket
-1. Checks-in the files into the repository
-1. Creates a WebHook to trigger the Build Jobs.
+1. Checkout the corresponding {type}-template-{runtime} from Jazz. For example if the user creates API using nodejs the Jenkins job will checkout api-template-nodejs from your local installed repo. 
+1. Create a new repository for your service.
+1. Push the template files into the new repository.
+1. Create a webHook to trigger builds when changes are made to this repo.
 
 ![Jazz Jenkins Create Service Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service.jpg)
 
-Meanwhile the Service catalog will display the service name in its listing page in the JazzUI (with status Creating). Once Service creation Jenkins Job completes the status will be changed to Active.
+### Deploy Service
 
-### Deploy Service - Dev
+build-pack-{service-type} is the Jenkins job that is responsible for deploying the service type. For example for an API service _build-pack-api_ is triggered to build and deploy the API. This job will:
 
-Build-Java-Api service the main CI/CD job that builds and deploys the Service into the AWS Platform.
-
-![Jenkins Build API Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_API_Dev.jpg)
-
-Note: Currently we support Java runtime only.
-
-1. Checks out the Service's code base
-1. Massage's the code properties files as need to deploy the Service
-1. Builds the service code base (based on Java, NodeJS, Python build scripts)
-1. Deploys of the service into DEV environment will commence
-   * First deploys the service's Lambda service
-   * Deploys the API Gateway service into the Framework's DEV API Gateway
-   * Service's DEV API Gateway End Point URL will be printed/displayed in the Jenkins log.
-     ![Service's DEV API Gateway End Point URL](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service_Stage_API_URL.jpg)
-     _**This Service DEV API End Point URL is to be used as Service URL.**_
-
-
-### Deploy Service - Stage/Production
-
-Build-Java-Api service the main CI/CD job that builds and deploys the Service into the AWS Platform.
-
-![Jenkins Build API Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Build_API.jpg)
-
-Note: Currently we support Java runtime only.
-
-1. Checks out the Service's code
-1. Massage's the code properties files as need to deploy the Service
-1. Builds the service code base (based on Java, NodeJS, Python build scripts)
-1. Deploys of the service into Stage environment will commennce
-   * First deploys the service's Lambda service
-   * Deploys the API Gateway service into the Framework's Stating API Gateway
-   * Service's Stage API Gateway End Point URL will be printed/displayed in the Jenkins log.
-     ![Service's Stage API Gateway End Point URL](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service_Stage_API_URL.jpg)
-     _**This Service Stage API End Point URL is to be used as Service URL.**_
-
-1. Production Deployment Stage
-
-   **Approval Stage** Prompts/Waits for User input - whether to promote the code to production. 
-   * If yes then the Service will be deployed to production. 
-   * Follows the same process as Deployment of the service into Stage.
-   * Once Production service is deployed the Production End Point URL will be printed/displayed in the Jenkins log.
-
-     _**This Service Production API End Point URL is to be used as Service URL.**_
+1. Check out the service's repository
+1. Build the service (based on Java, NodeJS, Python build scripts)
+1. Deploy the service to corresponding environment. For master branches it deploys to prod environment and non-master branches are deployed to a dev environment.
+1. Email notification is sent to the service owner with status of the build and deploy step. On successful deployment, email contains details of endpoint for API and Website and ARN for lambda.
 
 ### Delete-Service
 
-Delete Service Jenkins job will delete the service 
+delete-service Jenkins job is responsible for deleting service of any type. As part of the delete workflow, the job will: 
 
-1. First the Service will be un-deployed from all environments (Dev/Stage/Production)
-1. Service repository will be deleted in the BitBucket
-1. Service will be removed from the Service Catalog.
-
-![Jazz Delete Service Jenkins Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Delete_Service.jpg)
+1. Remove the service from all environments.
+1. Delete the repository
+1. Remove the service from the Jazz Service Catalog.
