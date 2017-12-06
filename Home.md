@@ -42,7 +42,7 @@ Jazz framework's installation is simplified so that it is easy to deploy in your
 
 
 # Jazz open source repositories:
-1. [jazz-core](https://github.com/tmobile/jazz-core)
+1. [jazz](https://github.com/tmobile/jazz-core)
    Code for framework's core components.
 1. [jazz-installer](https://github.com/tmobile/jazz-installer)
    Code for framework's installer.
