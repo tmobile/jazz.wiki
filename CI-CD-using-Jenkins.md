@@ -3,10 +3,8 @@
 Jazz Framework uses Jenkins as the CI/CD platform to deploy Jazz Services. Login into Jenkins Server using the credentials you provided during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status). 
 
 * [Create Service](#create-service)
-* [Deploy Service - Dev](#deploy-service---dev)
-* [Deploy Service - Stage/Prod](#deploy-service---stageproduction)
+* [Deploy Service - Dev](#deploy-service)
 * [Delete Service](#delete-service)
-
 
 ### Create-Service
 
