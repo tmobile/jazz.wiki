@@ -12,9 +12,7 @@ Jazz framework's web application provides user interface for service creation & 
 
 
 Note: 
-* Post Installation - Once the installation is complete, url to Jazz UI can be found in settings.txt (Look for AWS Cloud Front URL) 
-* User credentials required for you to login into Jazz UI are created in AWS Cognito.
-* User name and password for login would have been made available during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
+* Once the installation is complete, url to Jazz UI along with credentials to login would have been made available during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
 * Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins) to more about workflows behind service creation/deletion/deployments.
 
 
@@ -24,15 +22,15 @@ Jazz UI - Home Page:
 
 ![Jazz UI Home Page](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_LandingPage.JPG)
 
-Please login using the credentials provided above. After successful login, you will see the the dashboard page with service catalog.
+Please login using the credentials provided post [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status). After successful login, you will see the the dashboard page with service catalog.
 
 
 ## Service Catalog
 
 After successful Login - user is taken to the dashboard (services catalog) as shown below:
+* User can create new services by clicking on the "Create Service" button
 * Shows the list of services that were created using this framework
 * User can view the details of the service by clicking on the "service name" link
-* User can create new services by clicking on the "Create Service" button
 
 ![Jazz Developer API Services Catalog](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_ServicesCatalog.JPG)
 
@@ -54,15 +52,11 @@ Steps to create a new service:
 
 3) Choose the runtime: nodejs, java or python
 
-4) Provide service name
+4) Provide namespace and service name. Jazz checks if any service is already available with the given combination of namespace & service. 
 
-5) Provide namespace
+5) Click on 'Submit' button to create your service!
 
-6) Jazz checks if any service is already available with the given combination of namespace & service. A new service is allowed to be created only when it is available.
-
-7) Click on 'Submit' button to create your service!
-
-8) Once the service is successfully created, click on "Done" button and the screen returns to service catalog page where you would see your new service.
+6) Once the service is successfully created, click on "Done" button and the screen returns to service catalog page where you would see your new service.
 
   Note: For a new service, Jazz
 
@@ -86,9 +80,7 @@ Service details page provides the details of the service. You will find a link t
 
 ![Delete Service Confirmation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_DeleteService_Confirmation.JPG)
 
-* Delete button will be enabled after you provide the service name in the textbox.
-
-* Click on Delete button to delete the service.
+* Delete button will be enabled after you provide the service name in the textbox. Click on Delete button to delete the service.
 
 * Service deletion will take few minutes and the status of the service will be changed to reflect the current state of the service. 
 
