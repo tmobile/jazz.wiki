@@ -1,5 +1,3 @@
-# Jazz - UI
-
 ## Overview
 
 Jazz framework's web application provides user interface for service creation & management. 
