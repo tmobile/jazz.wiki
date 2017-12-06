@@ -74,7 +74,7 @@ Service details page provides the details of the service. You will find a link t
 
 ## Delete Service 
 
-* To delete a service, click the button "Delete Service" on the service details page. Please confirm the service name in the popup as shown below to confirm deletion:
+* To delete a service, click the button _Delete Service_ on the service details page. Please confirm the service name in the popup as shown below to confirm deletion:
 
 ![Delete Service Confirmation](https://github.com/tmobile/jazz-core/blob/master/wiki/images/JazzUI_DeleteService_Confirmation.JPG)
 
@@ -82,4 +82,4 @@ Service details page provides the details of the service. You will find a link t
 
 * Service deletion will take few minutes and the status of the service will be changed to reflect the current state of the service. 
 
-Please refer to [Jazz-Framework-CI-CD-using-Jenkins](https://github.com/tmobile/jazz-core/wiki/Jazz-Framework-CI-CD-using-Jenkins#delete-service) to know more on how Jenkins orchestrates the deletion of these services.
+Please refer to [CI-CD-using-Jenkins](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins#delete-service) for workflow details for deleting a service.
