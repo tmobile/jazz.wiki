@@ -2,10 +2,10 @@
 
 This document details the lifecycle of your Jazz services from creation to deployment to different  environments.
 
-* [Overview](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#overview)
-* [Workflow for API Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-api-deployment)
-* [Workflow for Lambda Deployment](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-lambda-deployment)
-* [Workflow for Website Deployment ](https://github.com/tmobile/jazz-core/wiki/Understanding-development-lifecycle-for-your-service#workflow-for-website-deployment)
+* [Overview](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service#overview)
+* [Workflow for API Deployment](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service#workflow-for-api-deployment)
+* [Workflow for Lambda Deployment](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service#workflow-for-lambda-deployment)
+* [Workflow for Website Deployment ](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-servicee#workflow-for-website-deployment)
 
 ## Overview
 
