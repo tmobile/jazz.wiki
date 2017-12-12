@@ -10,8 +10,8 @@
      * Components
      * Code Analysis and Validations
      * Application Logging
-* Developing a Lambda (Service type - Lambda) - (** Coming soon)
-* Developing Static Websites (Service type – Static website) - (** Coming soon)
+* Developing a Lambda (Service type - Lambda)
+* Developing Static Websites (Service type – Static website)
 
 
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
@@ -22,10 +22,10 @@ based on service types.
 | Service Types     | Runtime supported    | Main Configuration File |  API deployment file |
 |-------------------|----------------------|-------------------------|----------------------|
 | API               | NodeJs, Python, Java | deployment-env.yml      | swagger.json         |
-| ** Lambda         | NodeJs, Python, Java | deployment-env.yml      | N/A                  |
-| ** Static Website | NA                   | deployment-env.yml      | N/A                  |
+| Lambda            | NodeJs, Python, Java | deployment-env.yml      | N/A                  |
+| Static Website    | NA                   | deployment-env.yml      | N/A                  |
 ---------------------------------------------------------------------------------------------
- ** coming soon
+ 
 ## Developing an API (Service type - API)
 
 ### Defining the API specification
