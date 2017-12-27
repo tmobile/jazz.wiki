@@ -1,6 +1,7 @@
-# Service Types and Templates
+# Overview
 
-* Developing an API (Service type - API)
+* [Developing an API (Service type - API)](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-an-api-service-type---api)
+
      * Defining the API specification
      * Working with the Swagger Editor
      * Usage of basepath and path for longer URIs
@@ -10,8 +11,8 @@
      * Components
      * Code Analysis and Validations
      * Application Logging
-* Developing a Lambda (Service type - Lambda)
-* Developing Static Websites (Service type – Static website)
+* [Developing a Lambda (Service type - Lambda)](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-a-lambda-service-type---lambda)
+* [Developing Static Websites (Service type – Static website)] (https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-static-websites-service-type--static-website)
 
 
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
