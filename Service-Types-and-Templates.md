@@ -181,7 +181,7 @@ For example:
 
 #### RequestHandler:31 Hello! you have logged this message
 
-### Developing a Lambda (Service type - Lambda) (** Coming soon)
+### Developing a Lambda (Service type - Lambda)
 
 The 'Service Type Lambda' has the same deployment process and template structure as the 'Service Type – API' except the service doesn't do the
 deployment of swagger for API integration layer. So the template will not be having the 'swagger.json' file in it. All other configurations and process
@@ -193,7 +193,7 @@ NodeJS Python Java
 After successful deployment, the Jenkins logs will output the 'ARN' of the Lambda function being deployed in the AWS console. You can check out for
 the complete Jenkins Workflow and life cycle for Lambda at Serverless Services - Development LifeCycle
 
-### Developing Static Websites (Service type – Static website)  (** Coming soon)
+### Developing Static Websites (Service type – Static website)
 
 The Static Website service provides a way to develop static contents in html, deploy it to AWS through the same Jenkins CI/CD process. The workflow
 takes care of uploading the files/resources to S3 buckets, configure Cloud Front distributions and other related configurations. The static website
