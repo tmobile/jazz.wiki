@@ -1,6 +1,4 @@
-# Lifecycle of your Jazz service
-
-This document details the lifecycle of your Jazz services from creation to deployment to different  environments.
+This page details the lifecycle of your Jazz services from creation to deployment to different  environments.
 
 * [Overview](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service#overview)
 * [Workflow for API Deployment](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service#workflow-for-api-deployment)
