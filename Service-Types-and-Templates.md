@@ -12,7 +12,7 @@
      * Code Analysis and Validations
      * Application Logging
 * [Developing a Lambda (Service type - Lambda)](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-a-lambda-service-type---lambda)
-* [Developing Static Websites (Service type – Static website)] (https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-static-websites-service-type--static-website)
+* [Developing Static Websites (Service type – Static website)](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-static-websites-service-type--static-website)
 
 
 Based on the type of service being developed the developer will be provided with one of the following templates as listed below. Each Service type
