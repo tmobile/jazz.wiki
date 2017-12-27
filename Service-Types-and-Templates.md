@@ -212,10 +212,3 @@ web structure app folder structure
 ```
 You can check out for the complete Jenkins Workflow and life cycle for Website at Serverless Services - Development LifeCycle
 
-## References
-
-```
-Getting Started with Service Development using Serverless Framework
-Serverless Services - Development LifeCycle
-```
-
