@@ -24,17 +24,15 @@ This product is from T-Mobile in collaboration with UST-Global.
     * Plug and Play logging service that can integrate with any log monitoring service of your choice. Default installer works with ElasticSearch.
 
 # Installation and Setup
-Jazz framework's installation is simplified so that it is easy to deploy in your cloud (AWS). Please follow the instructions in wiki below.
+Please follow the instructions in [Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)'s wiki.
 
-[Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)
-
-# Documentation:
+# Documentation
 Please refer to the following documentation for more details about the framework:
 
 1. [Service Development using Jazz](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz)
 1. [Lifecycle of your Jazz service](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service)
 1. [Service Types and Templates](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates)
 
-# Jazz open source repositories:
-1. [jazz](https://github.com/tmobile/jazz): Code for framework's core components.
-1. [jazz-installer](https://github.com/tmobile/jazz-installer): Code for framework's installer.
+# Jazz open source repositories
+1. [jazz](https://github.com/tmobile/jazz): Code for framework's core components
+1. [jazz-installer](https://github.com/tmobile/jazz-installer): Code for framework's installer
