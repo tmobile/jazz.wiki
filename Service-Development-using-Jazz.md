@@ -60,7 +60,7 @@ To delete a service:
 1. In Jazz UI's services catalog locate your sevice and then click on "Service Name" to [view service details](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#view-service-details).
 1. [Delete the Service](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#delete-service) by clicking on the Delete Button.
 
-The Delete flow will delete the deployed services from AWS (all environments dev/prod) and will also delete the BitBucket repository codebase of the service.
+The Delete flow will delete the deployed services from AWS (all environments dev/prod) and will also delete the repository of the service.
 
 ## Monitoring Build & Deployment status for the service
 
