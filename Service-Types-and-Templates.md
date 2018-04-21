@@ -79,18 +79,11 @@ Test your API directly from Swagger editor:
 If the service uses a simple resource path (as shown below), you can specify basepath & path in your swagger definition in a simple way as represented
 below.
 
-```
-Required url = https://{PROD_API_KEY}.execute-api.{aws.region}.amazonaws.com/{env}/domain/service_name
-```
-```
-basepath = /{env}  - which can take the values of dev=Dev Env, stg=Stage Env, prod=Production Env
-```
-```
-domainpath = /domain  - Domain name specified at service creation
-```
-```
-path = /service_name
-```
+* Required url = https://{PROD_API_KEY}.execute-api.{aws.region}.amazonaws.com/{env}/domain/service_name
+* basepath = /{env}  - which can take the values of dev=Dev Env, stg=Stage Env, prod=Production Env
+* domainpath = /domain  - Domain name specified at service creation
+* path = /service_name
+
 
 #### Deployment Configuration file
 
@@ -98,9 +91,6 @@ The deployment configurations are stored in the deployment-env.yml file. This fi
 service instances will run etc. There are configurations fields specific to the run-time where the code will be deployed. The following are key fields to
 understand from a developer point of view.
 
-```
-[Fields]
-```
 ```
 service – The name of the API and which will also be the name of lambda function being deployed.
 ```
@@ -125,11 +115,13 @@ artifact – This is specific to java template. This should be same as the artif
 ```
 mainClass – This is specific to Java template. This should be the name of the main Handler class.
 ```
-**iamRoleARN - Your service will assume basic permissions that are required to execute in AWS environment. If you intend your service to do ANY
+```
+iamRoleARN - Your service will assume basic permissions that are required to execute in AWS environment. If you intend your service to do ANY
 special actions in AWS (for example, get list of EC2 instances, send a message to SQS etc.), you have to create a custom IAM role with the desired
 special permissions and add the ARN here. Since this is related to security in AWS, you may need to work with your AWS Admin team and have your
 request approved & role created in your AWS account. Ensure that your role contains the following permissions by default. Not having these permissions might result in
 deployment failure for your service.
+```
 
 
 ### Test Driven Development (TDD)
@@ -139,20 +131,16 @@ enables TDD development. Developers are free to extend it and add more unit test
 'mocha' with 'Chai' as the unit testing framework. Java uses JUnit and python 'py test.
 
 All unit test cases will be run when the Job executes and throw errors if there is a failure in test cases. The logs can be accessed from the Jenkins
-console output. A sample test case is given below:
-
-```
-Mocha framework uses a describe function to describe the
+console output. Mocha framework uses a describe function to describe the
 features we are developing and it encapsulate the test cases (or
 expectations) in a function called 'it'. As you can see from the code
 the 'it' function is similar to 'describe' except that's where we put all
 the assertions. 'Chai' is the framework used for assertions. There
 are other options as well and developer is free to use it.
-```
-```
+
 Similarly you check out other templates for respective unit testing
 conventions.
-```
+
 #### Code Analysis and Validations
 
 The Jenkins Job will run a validation step at the beginning to validate the 'deployment-env.yml' file and 'swagger.json' for wrong or invalid configurations.
@@ -176,21 +164,14 @@ Python uses custom loggers in the templates. All templates are following a commo
 
 Format: {TIMESTAMP} {REQUEST_ID} {LOG_LEVEL} {CLASS/FUNCTION:LINE NUMBER} {LOG_MESSAGE}
 
-For example:
-
-#### 2017-04-07 00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO
-
-#### RequestHandler:31 Hello! you have logged this message
+Example: 2017-04-07 00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO RequestHandler:31 Hello! you have logged this message
 
 ### Developing a Lambda (Service type - Lambda)
 
 The 'Service Type Lambda' has the same deployment process and template structure as the 'Service Type – API' except the service doesn't do the
 deployment of swagger for API integration layer. So the template will not be having the 'swagger.json' file in it. All other configurations and process
-explained above will be applicable for this service type as well. Check out the lambda template file structure for each run-time in the screenshot below.
+explained above will be applicable for this service type as well. 
 
-```
-NodeJS Python Java
-```
 After successful deployment, the Jenkins logs will output the 'ARN' of the Lambda function being deployed in the AWS console. You can check out for
 the complete Jenkins Workflow and life cycle for Lambda at Serverless Services - Development LifeCycle
 
@@ -200,15 +181,9 @@ The Static Website service provides a way to develop static contents in html, de
 takes care of uploading the files/resources to S3 buckets, configure Cloud Front distributions and other related configurations. The static website
 template provides the below files to give a kick start.
 
-deployment-env.yml - which has the name of the website to be deployed
+deployment-env.yml - which has the id of the service to be deployed
 'app' – This is the web folder which has all the static content in it. Usually it will have html, style sheets files, images, font etc. The 'app' root should be
 having an index.html file that would be the home page of your website.
 
-Check out the complete file structure below:
-
-
-```
-web structure app folder structure
-```
 You can check out for the complete Jenkins Workflow and life cycle for Website at Serverless Services - Development LifeCycle
 
