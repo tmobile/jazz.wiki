@@ -4,7 +4,7 @@
 1. [Documentation](https://github.com/tmobile/jazz/wiki#documentation)
 
 # Introduction
-Jazz is an open source serverless framework to accelerate the adoption of serverless architectures. Jazz helps your developers focus on code instead of managing infrastructure required for deploying your applications.
+Jazz is an open source product that accelerates adoption of serverless architectures. Jazz helps your developers focus on code instead of managing infrastructure required for building and deploying your applications.
 
 This product is from T-Mobile in collaboration with UST-Global.
 
@@ -18,7 +18,7 @@ This product is from T-Mobile in collaboration with UST-Global.
 
 3. User authentication & Security
     * Plug and Play authentication service. Default installer works with Cognito. 
-    * Streamlined security model so that you won't miss adding security controls to your services.
+    * Streamlined security model where security controls are applied to all your serverless services.
 
 4. Logging
     * Plug and Play logging service that can integrate with any log monitoring service of your choice. Default installer works with ElasticSearch.
@@ -27,12 +27,13 @@ This product is from T-Mobile in collaboration with UST-Global.
 Please follow the instructions in [Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)'s wiki.
 
 # Documentation
-Please refer to the following documentation for more details about the framework:
+Please refer to the following documentation for more details about the product:
 
 1. [Service Development using Jazz](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz)
 1. [Lifecycle of your Jazz service](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service)
 1. [Service Types and Templates](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates)
 
 # Jazz open source repositories
-1. [jazz](https://github.com/tmobile/jazz): Code for framework's core components
-1. [jazz-installer](https://github.com/tmobile/jazz-installer): Code for framework's installer
+1. [jazz](https://github.com/tmobile/jazz): Includes microservices, CI/CD and templates that power Jazz
+1. [jazz-installer](https://github.com/tmobile/jazz-installer): Installer for Jazz
+1. [jazz-content](https://github.com/tmobile/jazz-content): Static content for Jazz
