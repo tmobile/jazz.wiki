@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 1. [Introduction](https://github.com/tmobile/jazz/wiki#introduction)
 1. [Installation and Setup](https://github.com/tmobile/jazz/wiki#installation-and-setup)
 1. [Documentation](https://github.com/tmobile/jazz/wiki#documentation)
