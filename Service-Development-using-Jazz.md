@@ -22,14 +22,14 @@ You can create services of the following types using Jazz framework.
 
 To create Developer Serverless Services using Jazz Framework - please refer the [Jazz UI - Create Services steps](https://github.com/tmobile/jazz-core/wiki/Jazz-UI---Overview#create-service-developer-api-service-page).
 
- 1) You need to provide the details below when you create a new service:
+ 1) To create a new service you provide details below:
 
  -----------------------------------------------------------------------------------------------------------------------------------
 | Service Type 	| Rest API                         	| Lambda                  	| Website                          	|
 |--------------	|----------------------------------	|----------------------------------	|----------------------------------	|
 | Inputs       	| Namespace Name                      	| Namespace Name                      	| Namespace Name                      	|
 |              	| Service Name                     	| Service Name                     	| Service Name                     	|
-|              	| Service Description             	| Service Description             	| Service Description             	|
+|              	| Service Description (Optional)      	| Service Description  (Optional)    	| Service Description   (Optional)           	|
 |              	| Service Runtime                  	| Service Runtime                  	| Service Runtime                  	|
  -----------------------------------------------------------------------------------------------------------------------------------
 
