@@ -21,7 +21,7 @@
             }
         }
         ```
-    * For each API resource, that you want to protect, you will add a _security_ section (similar to [here](https://github.com/tmobile/jazz/blob/master/jazz_services/swagger/swagger.json#L250)). If you are enabling CORS, you don't want to add protection to your OPTIONS request.
+    * For each API resource, that you want to protect, you will add a _security_ section (similar to [here](https://github.com/tmobile/jazz/blob/master/core/jazz_services/swagger/swagger.json#L250)). If you are enabling CORS, you don't want to add protection to your OPTIONS request.
         ```
         "security": [
             {
