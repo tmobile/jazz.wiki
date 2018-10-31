@@ -39,7 +39,7 @@ Please refer to the following documentation for more details:
 
 * [Service Development using Jazz](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz)
 * [Lifecycle of your Jazz service](https://github.com/tmobile/jazz/wiki/Lifecycle-of-your-Jazz-service)
-* [Service Types and Templates](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates)
+* [Supported Service Types and Code Templates](https://github.com/tmobile/jazz/wiki/Supported-Service-Types-and-Code-Templates)
 
 # Tutorials
 #### Create an API 
