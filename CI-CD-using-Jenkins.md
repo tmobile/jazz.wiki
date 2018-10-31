@@ -6,30 +6,28 @@ Jazz Framework uses Jenkins as the CI/CD platform to deploy Jazz Services. Login
 * [Deploy Service](#deploy-service)
 * [Delete Service](#delete-service)
 
-### Create-Service
+### Create Service
 
-When user creates a new service, Jenkins _create-service_ job is triggered for build and deployment. This job will: 
+When user creates a new service, Jenkins _create-service_ job is triggered for service bootstrapping process. This job will: 
 
-1. Checkout the corresponding {type}-template-{runtime} from Jazz. For example if the user creates API using nodejs the Jenkins job will checkout api-template-nodejs from your local installed repo. 
-1. Create a new repository for your service.
-1. Push the template files into the new repository.
-1. Create a webHook to trigger builds when changes are made to this repo.
-
-![Jazz Jenkins Create Service Job](https://github.com/tmobile/jazz-core/blob/master/wiki/images/Jenkins_Create_Service.jpg)
+1. Checkout the corresponding _{service_type}-template-{runtime}_ from Jazz (For example, if user creates an _API_ using _nodejs_ runtime, jenkins job will checkout _api-template-nodejs_ from the template repository
+1. Create a new code repository (Git) for the service
+1. Push the template into the new repository
+1. Create a web-hook for the repository to trigger builds automatically when changes are made to the new repository (to enable CI/CD!)
 
 ### Deploy Service
 
-build-pack-{service-type} is the Jenkins job that is responsible for deploying the service type. For example for an API service _build-pack-api_ is triggered to build and deploy the API. This job will:
+Any change to user's code repository will automatically trigger new jenkins job that builds, tests & deploys to a specific environment (Jazz creates end-to-end environments automatically). _build-pack-{service_type}_ is the jenkins job that is responsible for building and deploying the code (For example, _build-pack-api_ is triggered to build and deploy code changes to services of type API. This job will:
 
-1. Check out the service's repository
+1. Checkout the code from code repository
 1. Build the service (based on Java, NodeJS, Python build scripts)
-1. Deploy the service to corresponding environment. For master branches it deploys to prod environment and non-master branches are deployed to a dev environment.
-1. Email notification is sent to the service owner with status of the build and deploy step. On successful deployment, email contains details of endpoint for API and Website and ARN for lambda.
+1. Deploy the code to corresponding environment. For _master_ branches, code gets deployed to production environment and for non-master branches (feature, hotfix etc.) code gets deployed to a dedicated development environment (that Jazz creates automatically during branch creation)
+1. Email notification is sent to the service owner with status of the build/deployment. On successful deployment, email contains service endpoint details that are ready to use
 
-### Delete-Service
+### Delete Service
 
-delete-service Jenkins job is responsible for deleting service of any type. As part of the delete workflow, the job will: 
+With a click of a button, Jazz takes care of deleting and cleaning up of the artifacts that it created. It keeps track of every asset for a service in asset catalog. A dedicated Jenkins job is responsible for deleting service of all service types. As part of the delete workflow, the job will: 
 
-1. Remove the service from all environments.
+1. Remove the service from all environments, all the assets (API endpoints, functions, roles, S3 buckets etc.) will be deleted as part of the workflow.
 1. Delete the repository
-1. Remove the service from the Jazz Service Catalog.
+1. Remove the service from the Jazz service catalog
