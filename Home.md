@@ -58,12 +58,12 @@ Please refer to the following documentation for more details:
 * [jazz-installer](https://github.com/tmobile/jazz-installer): Installer for Jazz
 * [jazz-content](https://github.com/tmobile/jazz-content): Static content for Jazz
 
-#UI Automation Tests
+# UI Automation Tests
 
 Checkout the code from GitHub:                                               
 [https://github.com/tmobile/jazz/tree/master/core/jazz_ui](https://github.com/tmobile/jazz/tree/master/core/jazz_ui)
 
-##Protractor Installation
+## Protractor Installation
 
 1: Open command prompt and type "**npm install –g protractor**" and hit Enter.
 Check the installation and version using "**Protractor --version.**"
