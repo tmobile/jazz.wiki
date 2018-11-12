@@ -4,7 +4,7 @@
 * [Installation and Setup](https://github.com/tmobile/jazz/wiki#installation-and-setup)
 * [Documentation](https://github.com/tmobile/jazz/wiki#documentation)
 * [Video Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
-
+* [UI Automation Tests](https://github.com/tmobile/jazz/wiki#ui-automation-tests)
 
 # Introduction
 Jazz is an open source product that accelerates adoption of serverless architectures. Jazz helps your developers focus on code instead of managing infrastructure required for building and deploying your serverless applications.
