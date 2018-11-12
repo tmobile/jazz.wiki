@@ -78,7 +78,7 @@ Note: The web driver manager is used for running the tests against the angular w
 
 4: Install Node JS and set the "path" on ENV variable properly (which will be set automatically)
 
-##Files Needed for the run
+## Files Needed for the run
 
 Protractor needs two files to run, a spec file and configuration file.          
 
@@ -88,13 +88,13 @@ Protractor needs two files to run, a spec file and configuration file.
 
 To generate better reports, we use a package called   jasmine-spec-reporter .
 
-##How to configure jasmine-spec-reporter
+## How to configure jasmine-spec-reporter
 
 1.	Install jasmine-spec-reporter through the command:      
  **npm install jasmine-spec-reporter --save-dev**
 2.	In the Protractor configuration file, import the package and configure the customizable options:
 
-##Run the test:
+## Run the test:
 Open the command prompt:
 Execute the command:  **protractor protractor.conf.js**
 
@@ -109,7 +109,7 @@ Configuration.js file should contain the following credentials to run:
   
   REG_USER_NAME: 'uname' + Date.now() + '@gmail.com',           
   
-   REG_PASS_WORD: 'passcode123'  [We can give any values]          
+  REG_PASS_WORD: 'passcode123'  [We can give any values]          
    
   REG_CODE: 'jazz'            
   
