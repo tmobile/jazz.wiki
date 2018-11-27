@@ -1,6 +1,6 @@
 # Overview
 
-* [Developing an API (Service type - API)](https://github.com/tmobile/jazz/wiki/Service-Types-and-Templates#developing-an-api-service-type--api)
+* [Developing an API (Service type - API)](https://github.com/tmobile/jazz/wiki/Supported-Service-Types-and-Code-Templates#developing-an-api-service-type---api)
     * Defining the API specification
     * Deployment Configurations
     * Test Driven Development (TDD)
