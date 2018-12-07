@@ -34,3 +34,31 @@
         ```
 
 # How do I stream my logs to Splunk?
+Streaming your service logs to Splunk is a simple two step process. Before we begin, we will need the following info from your Splunk account:
+
+* [HTTP Event Collector (HEC) Token](https://docs.splunk.com/Documentation/Splunk/latest/Data/UsetheHTTPEventCollector#HEC_and_managed_Splunk_Cloud)
+* [Index](http://docs.splunk.com/Splexicon:Index)  
+* [HTTP Event Collector Endpoint](https://docs.splunk.com/Documentation/Splunk/latest/Data/UsetheHTTPEventCollector): Here is some helpful info to build this endpoint URL:
+```
+For Splunk Cloud customers, the standard HEC URI is:
+https://http-inputs-customer_stack.splunkcloud.com/services/collector
+
+If you are using AWS Firehose, then you will have a second HEC URL:
+https://http-inputs-firehose-customer_stack.splunkcloud.com/services/collector
+
+For customers running HEC on their own deployments or using the Splunk test drive instance, specify port 8088:
+https://input-prd-uniqueid.cloud.splunk.com:8088/services/collector
+```
+
+1. Using Jazz admin credentials, clone `jazz-build-module` repo in your Jazz Instance. Open `jazz-installer-vars.json` file and update the "SPLUNK" node with appropriate values and push your changes to `master` branch:
+```
+"SPLUNK": {
+        "IS_ENABLED": "true",
+        "ENDPOINT": "{HTTP Event Collector Endpoint}",
+        "HEC_TOKEN": "{HTTP Event Collector (HEC) Token}",
+        "INDEX": "{Index}"
+ }
+```  
+2. Using Jazz admin credentials, clone `jazz_splunk-kinesis-log-streamer` repo in your Jazz Instance. Update README.md (or any other file) with some trivial changes and push your changes to `master` branch.
+
+Once the changes are deployed, you would see that the logs are now streaming to your Splunk Index. 
