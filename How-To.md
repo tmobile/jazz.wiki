@@ -59,6 +59,6 @@ https://input-prd-uniqueid.cloud.splunk.com:8088/services/collector
         "INDEX": "{Index}"
  }
 ```  
-2. Using Jazz admin credentials, clone `jazz_splunk-kinesis-log-streamer` repo in your Jazz Instance. Update README.md (or any other file) with some trivial changes and push your changes to `master` branch.
+2. Using Jazz admin credentials, clone `jazz_splunk-kinesis-log-streamer` repo in your Jazz Instance. Update README.md (or any other file) with some trivial changes and push your changes to `master` branch. This will trigger a new deployment and update the log streamer to pick up the new changes.
 
 Once the changes are deployed, you would see that the logs are now streaming to your Splunk Index. 
