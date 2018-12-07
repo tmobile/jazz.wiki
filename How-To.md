@@ -1,8 +1,8 @@
 ## How do I attach my custom Lambda function to authenticate my API Gateway requests?
 
-* You can leverage AWS API Gateway's Custom Authorizer [feature](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html) to enabled Authentication/Authorization on your API resource. This can easily be done for APIs created using Jazz by updating your API's swagger. 
-* Lets see this through an example - 
-    * Using Jazz, create a Lambda function that will handle authentication. In this example, lets say we gave namespace as **myNamespace** and service name as **myAuthorizer** while choosing service type of _function_.
+* You can leverage AWS API Gateway's Custom Authorizer [feature](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html) to enable Authentication and Authorization for your API resource. This can easily be done for APIs created using Jazz by updating your API's swagger. 
+* Lets see this through an example:
+    * Using Jazz, create a Lambda function that will handle authentication. In this example, let's say we gave namespace as **myNamespace** and service name as **myAuthorizer** while choosing service type of _function_.
     * Now lets start updating the swagger (swagger/swagger.json) of your service (API). 
     * Add a security definition node at the root (similar to [here](https://github.com/tmobile/jazz/blob/master/core/jazz_services/swagger/swagger.json#L1243))
         ```
