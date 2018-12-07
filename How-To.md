@@ -1,4 +1,4 @@
-* [How do I attach my custom Lambda function to authenticate my API Gateway requests?](https://github.com/tmobile/jazz/wiki/How-To#how-do-i-attach-my-custom-lambda-function-to-authenticate-my-api-gateway-requests)
+* [How do I authenticate API Gateway requests?](https://github.com/tmobile/jazz/wiki/How-To#how-do-i-attach-my-custom-lambda-function-to-authenticate-my-api-gateway-requests)
 * [How do I stream my logs to Splunk?](https://github.com/tmobile/jazz/wiki/How-To#how-do-i-stream-my-logs-to-splunk)
 
 # How do I attach my custom Lambda function to authenticate my API Gateway requests?
