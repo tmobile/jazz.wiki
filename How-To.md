@@ -1,4 +1,7 @@
-## How do I attach my custom Lambda function to authenticate my API Gateway requests?
+* [How do I attach my custom Lambda function to authenticate my API Gateway requests?](https://github.com/tmobile/jazz/wiki/How-To#how-do-i-attach-my-custom-lambda-function-to-authenticate-my-api-gateway-requests)
+* [How do I stream my logs to Splunk?](https://github.com/tmobile/jazz/wiki#high-level-features)
+
+# How do I attach my custom Lambda function to authenticate my API Gateway requests?
 
 * You can leverage AWS API Gateway's Custom Authorizer [feature](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html) to enable Authentication and Authorization for your API resource. This can easily be done for APIs created using Jazz by updating your API's swagger. 
 * Lets see this through an example:
@@ -29,3 +32,5 @@
             }
         ]
         ```
+
+# How do I stream my logs to Splunk?
