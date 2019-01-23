@@ -11,21 +11,22 @@ Jazz is an open source product that accelerates adoption of serverless architect
 # High Level Features
 
 1. Create your serverless service within a couple of minutes!
-    * Jazz helps your teams to quickly create serverless services (for example, API/Function/Static Website)  in minutes. Once created, service endpoints are available to use almost instantaneously.
+    * Jazz helps your teams to quickly create serverless services (API/Function/Static Website) in under 
+a minute. Once created, service endpoints are available to use almost instantaneously.
 
 2. Focus on your code!
     * Jazz bundles all the best practices into well-defined 'code templates' and pushes into a dedicated git repository.
-    * Supports multiple programming languages: Java, Python, NodeJS.
+    * Supports multiple programming languages: Java, Python, NodeJS, Go.
 
 3. Intuitive User Interface to make software development a lot more fun!
     * Create, view and manage your services using Jazz's simple yet powerful user interface.
 
 4. CI/CD for serverless architectures - Solved!
-    * Jazz comes with all the CI/CD hooks in place levaraging open source tools like Jenkins. In under a minute, developers changes are deployed without any additional setup.
-    * CI/CD workflows come with other great goodies like automated code scan, code quality reports, unit testing etc. making Jazz enterprise ready!
+    * Jazz comes with all the CI/CD hooks in place leveraging open source tools like Jenkins. In under a minute, developers changes are deployed without any additional setup.
+    * CI/CD workflow includes automated code scan, code quality reports, running your unit tests etc. making Jazz enterprise ready!
 
 5. Authentication & Security
-    * Supports Plug-and-Play authentication service. Default stack works with AWS Cognito which can extended to support other auth services.
+    * Supports Plug-and-Play authentication service. Default stack works with AWS Cognito which can be extended to support other authentication services.
     * Streamlined security model where security controls are applied to all your serverless services automatically which makes your services compliant by default.
 
 6. Logging
