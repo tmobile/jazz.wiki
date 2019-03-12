@@ -52,6 +52,9 @@ Please refer to the following documentation for more details:
 #### Developer Experience
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=6Kp1yxMjn1k" target="_blank"><img src="http://img.youtube.com/vi/6Kp1yxMjn1k/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
 
+#### Create a serverless API in Apigee
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=foOjGP6Sqgg" target="_blank"><img src="http://img.youtube.com/vi/foOjGP6Sqgg/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
+
 
 # List of Jazz open source repositories
 * [jazz](https://github.com/tmobile/jazz): Includes Microservices, CI/CD and code templates that power Jazz
