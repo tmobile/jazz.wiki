@@ -1,1 +1,1 @@
-Self-service create manage serverless services
+Create! Manage! Self-service!
