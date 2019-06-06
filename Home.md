@@ -1,7 +1,7 @@
 # Overview
 * [Introduction](https://github.com/tmobile/jazz/wiki#introduction)
 * [Features](https://github.com/tmobile/jazz/wiki#high-level-features)
-* [Installation](https://github.com/tmobile/jazz/wiki#installation-and-setup)
+* [Installation](https://github.com/tmobile/jazz/wiki#installation)
 * [Video Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
 
 # Introduction
