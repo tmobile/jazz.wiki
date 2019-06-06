@@ -3,5 +3,6 @@
 * [Installation](https://github.com/tmobile/jazz/wiki#installation)
 * [UI Overview](https://github.com/tmobile/jazz/wiki/Jazz-UI-Overview)
 * [Terminology](https://github.com/tmobile/jazz/wiki)
+* [Extensions](https://github.com/tmobile/jazz/wiki)
 * [Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
 
