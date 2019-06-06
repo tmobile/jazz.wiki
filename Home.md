@@ -2,7 +2,6 @@
 * [Introduction](https://github.com/tmobile/jazz/wiki#introduction)
 * [Features](https://github.com/tmobile/jazz/wiki#high-level-features)
 * [Installation](https://github.com/tmobile/jazz/wiki#installation-and-setup)
-* [Documentation](https://github.com/tmobile/jazz/wiki#documentation)
 * [Video Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
 
 # Introduction
@@ -40,9 +39,6 @@ Jazz is an open source product that accelerates adoption of serverless architect
 
 # Installation
 Please follow the instructions in [Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)'s wiki.
-
-# Documentation
-You can find more detailed information on the features [here](https://github.com/tmobile/jazz/wiki).
 
 # Tutorials
 #### Create a serverless API 
