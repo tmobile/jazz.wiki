@@ -62,6 +62,8 @@ You can view the deployment status using Jazz UI in 'Deployments' view for each 
 
 ## Developing an API (Service type - `api`)
 
+Read [this](#development-workflow) before reading more about `api` development!
+
 ### Defining the API specification
 
 Developing an API starts with defining an API specification using swagger. The default template provides a working sample of a swagger specification to start with, defining few basic model definitions, mappings required for handling success and failure scenarios, request/response mappings, CORS header definitions for allowing cross-site origin calls etc. Swagger specification can be developed in JSON/YAML; Jazz template comes with a JSON version. A sample version of the specification is available in `swagger` folder.
@@ -117,14 +119,21 @@ Example: `2017-04-07T00:01:39 5faf8e67-1b25-11e7-80c2-05b982578e1a INFO RequestH
 
 ## Developing a Function (Service type - `function`)
 
+Read [this](#development-workflow) before reading more about `function` development!
+
 Services of type `function` have the same build/deployment process and template structure similar to `api` services except for the swagger specification. All other configurations and process explained above will be applicable for this service type as well.
 
 After successful deployment, Jazz UI will display the endpoint (ARN) of the function (lambda) under each environment.
 
 ## Developing a Static Website (Service type – `static website`)
-Jazz provides a simple template when developers create Static Websites. Developers need to (git) push the static content into a folder in the template. Jazz takes care of uploading this static content to an S3 bucket, configure CloudFront distribution (if user opts in) and updates other applicable configurations. The static website template contains these two files/folders -
+
+Read [this](#development-workflow) before reading more about `static website` development!
+
+Jazz provides a simple template when developers create static websites. Developers can choose one of the supported frameworks like `angular`,`react` in Jazz UI (Other frameworks can be used but the build task will be skipped by Jazz in this case, it simply uploads the content in `app` folder to the cloud). Developers need to (git) push the website content into the `app` folder. Jazz takes care of building the website (for supported frameworks), uploading the static content to cloud services (like `Amazon S3`), configure CDN (like `Amazon CloudFront`) if user opts in and updates other applicable configurations. 
+
+The static website template contains these two files/folders -
 
 * `deployment-env.yml` contains `service_id` and few other configuration values that Jazz might need during deployment.
 * `app` folder contains static content - html, css, js, images, fonts etc. This folder should contain index.html file that would be the home page of your website.
 
-After successful deployment, Jazz UI will display the endpoint (CloudFront for AWS) for the service under each environment.
+After successful deployment, Jazz UI will display the endpoint (`Amazon CloudFront` endpoint, for example) for each environment.
