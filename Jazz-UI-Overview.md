@@ -53,7 +53,7 @@ From the service list page, click on any service which would take you to the ser
 
 ![Service Details](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/service-details.png)
 
-Service details page provides the details of the service. You will find a link to the code repository where the template files are available for further development. You will also find list of available environments (`production` & `staging` comes with it by default) under this service. Depending upon your role on this service (`administrator`, `read-only`), you would be able to performs actions like updating service details, manage access controls to this service, delete service etc.
+Service details page provides the details of the service. You will find a link to the code repository where the template files are available for further development. You will also find list of available environments (`production` & `staging` comes with it by default) under this service. Depending upon your role on this service (`administrator`, `read-only`), you would be able to perform actions like updating service details, manage access controls for a service, delete service etc.
 
 ## Environment Details
 
