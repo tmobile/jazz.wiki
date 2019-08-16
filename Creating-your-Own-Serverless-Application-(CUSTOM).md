@@ -1,6 +1,6 @@
 ## Overview
 
-Users can now create their own Serverless Applications (SLS APP) using the Jazz platform. SLS APP is a collection of events, functions and resources needed for your application under a single service which was not supported earlier. This empowers the developer to develop complex applications spanning across multiple APIs, Functions and Resources.
+Users can now create their own Serverless Applications (CUSTOM) using the Jazz platform. CUSTOM Application is a collection of events, functions and resources needed for your application under a single service which was not supported earlier. This empowers the developer to develop complex applications spanning across multiple APIs, Functions and Resources.
 
 * [Supported Resources](#supported-resources)
 * [Supported Event Sources](#supported-event-sources)
@@ -36,24 +36,24 @@ Users can now create their own Serverless Applications (SLS APP) using the Jazz 
 
 ### Create Service
 #### Part 1: Service Type
-![Jazz UI - SLS APP Create Service 1 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-1.png)
+![Jazz UI - CUSTOM Create Service 1 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-1.png)
 #### Part 2: Service Runtime
-![Jazz UI - SLS APP Create Service 2 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-2.png)
+![Jazz UI - CUSTOM Create Service 2 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-2.png)
 #### Part 3: Service Details
-![Jazz UI - SLS APP Create Service 3 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-3.png)
+![Jazz UI - CUSTOM Create Service 3 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-3.png)
 #### Part 4: Application Definition (Default)
-![Jazz UI - SLS APP Create Service 4 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-4.png)
+![Jazz UI - CUSTOM Create Service 4 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-4.png)
 #### Part 5: Application Definition (User Specified)
-![Jazz UI - SLS APP Create Service 5 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-5.png)
+![Jazz UI - CUSTOM Create Service 5 of 5](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-create-service-5.png)
 
 ### List Service
-![Jazz UI - SLS APP List Services](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-list-services.png)
+![Jazz UI - CUSTOM List Services](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-list-services.png)
 
 ### Edit Service
 #### Part 1: Environment Application Definition
-![Jazz UI - SLS APP Edit Application Definition 1 of 2](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-edit-service-application-definition.png)
+![Jazz UI - CUSTOM Edit Application Definition 1 of 2](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-edit-service-application-definition.png)
 #### Part 2: Edit Environment Application Definition
-![Jazz UI - SLS APP Edit Application Definition 2 of 2](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-edit-service-application-definition-2.png)
+![Jazz UI - CUSTOM Edit Application Definition 2 of 2](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-edit-service-application-definition-2.png)
 
 ## ARN Templates
 ![ARN Templates for supported Resources in whitelist.yml](https://raw.githubusercontent.com/tmobile/jazz/master/misc/wiki/images/sls-app-arn-for-resources-in-whitelist-yml.png)
