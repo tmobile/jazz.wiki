@@ -41,6 +41,13 @@ Jazz is an open source product that accelerates adoption of serverless architect
 Please follow the instructions in [Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)'s wiki.
 
 # Tutorials
+
+#### Jazz Developer Experience (Version2018)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=6Kp1yxMjn1k" target="_blank"><img src="http://img.youtube.com/vi/6Kp1yxMjn1k/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
+
+#### Jazz Developer Experience (Version2019)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=KZxvqTZiUQI" target="_blank"><img src="http://img.youtube.com/vi/KZxvqTZiUQI/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
+
 #### Create a serverless API 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=CRhY0hVFueI" target="_blank"><img src="http://img.youtube.com/vi/CRhY0hVFueI/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
 
@@ -49,9 +56,6 @@ Please follow the instructions in [Jazz Installer](https://github.com/tmobile/ja
 
 #### Create a Static Website 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=z0BcwY3Yk5E" target="_blank"><img src="http://img.youtube.com/vi/z0BcwY3Yk5E/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
-
-#### Jazz Developer Experience
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=6Kp1yxMjn1k" target="_blank"><img src="http://img.youtube.com/vi/6Kp1yxMjn1k/hqdefault.jpg" alt="" width="240" height="180" border="10" /></a>
 
 
 # List of Jazz open source repositories
