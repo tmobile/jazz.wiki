@@ -32,7 +32,7 @@ After successful login, user is taken to the service list view as shown below:
 
 ## Create Service
 
-To create a new service, click on "Create Service" button. User can create a service of the supported service types - `api`, `function`, `static website` or a `custom app` (coming soon). Please refer to [Service Development using Jazz](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz) for more details.
+To create a new service, click on "Create Service" button. User can create a service of the supported service types - `api`, `function`, `static website` or a `custom` serverless app. Please refer to [Service Development using Jazz](https://github.com/tmobile/jazz/wiki/Service-Development-using-Jazz) for more details.
 
 ![Create Service](https://github.com/tmobile/jazz/blob/master/misc/wiki/images/create-service.png)
 
