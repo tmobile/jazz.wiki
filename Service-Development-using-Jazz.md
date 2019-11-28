@@ -8,6 +8,7 @@ You can start creating your service using the Jazz UI. If you haven't already, i
   * [Developing an API (Service type - `api`)](#developing-an-api-service-type---api)
   * [Developing a Function (Service type - `function`)](#developing-a-function-service-type---function)
   * [Developing a Static Website (Service type – `static website`)](#developing-a-static-website-service-type--static-website)
+  * [Developing a Serverless Framework based Application (Service type – `custom`)](#developing-a-serverless-framework-based-application-service-type--custom)
 * [Service Deletion](#service-deletion)
 * [Monitoring Build & Deployment status for the service](#monitoring-build--deployment-status-for-the-service)
 
@@ -16,10 +17,11 @@ You can start creating your service using the Jazz UI. If you haven't already, i
 Today, you can create services of the following types using Jazz.
 
 * RESTful APIs
-* Functions (example: AWS Lambda)
+* Functions (example: AWS Lambda, Azure functions)
 * Static Websites
+* [Serverless Framework](https://github.com/serverless/serverless) based applications
 
-We plan to support custom application templates leveraging commonly used frameworks like [serverless](https://github.com/serverless/serverless) & [aws sam](https://github.com/awslabs/serverless-application-model) very soon!
+We plan to support custom application templates leveraging commonly used frameworks like [aws sam](https://github.com/awslabs/serverless-application-model) very soon!
 
 ## Service Creation
 
@@ -34,10 +36,12 @@ Refer [wiki](https://github.com/tmobile/jazz/wiki/Jazz-UI-Overview#create-servic
   * _deployment-env.yml_ file has the service & deployment related configurations
   * _swagger.json_ has the API specifications (for service type - `api`)
   * _app_ folder has the static content (for service type - `static website`)
+  * `serverless.yml` file for your application definition (for service type - `custom`)
 * Take time & go through the template! Once you understand where and what to change, start working on your code to implement your business logic and push the changes to a feature branch. As a best practice, you should always push your changes to a feature branch. Jazz, by default, rejects any direct code push to `master` branch.
 * On pushing your changes to a feature branch, a deployment workflow kicks in automatically through Jenkins that builds, deploys and notifies user with the deployment. Since Jazz creates environments automatically, your changes to the feature branch gets deployed to a dedicated development environment. Look for a new environment with the same name as your feature branch in service details page. This will be your dedicated development environment!
 * In Jazz UI, 'Deployments' section under your environment will reflect the deployment status. With a simple button click, you can retry a deployment if it fails for any reason. On a successful deployment, developer gets an email with the service endpoint details. For example, for a function in AWS, you will receive the function's ARN (Amazon Resource Name).
 * Once deployment is successful, Jazz UI should show the service endpoint in the particular 'Environment' View. Remember that Jazz creates a dedicated development environment per branch!  Once you see expected results for your service (say, your endpoint works!) on the development environment, you will have to submit a PR (Pull Request) to merge the changes to the master branch to deploy your changes to production environment.
+![Development Workflow](https://github.com/tmobile/jazz-content/blob/master/wiki/images/cicd/deployment-workflow.png)
 
 ## Service Deletion
 
@@ -137,3 +141,7 @@ The static website template contains these two files/folders -
 * `app` folder contains static content - html, css, js, images, fonts etc. This folder should contain index.html file that would be the home page of your website.
 
 After successful deployment, Jazz UI will display the endpoint (`Amazon CloudFront` endpoint, for example) for each environment.
+
+## Developing a Serverless Framework based application (Service type – `custom`)
+
+Read [this](https://github.com/tmobile/jazz/wiki/Serverless-Framework-Support) for details.
