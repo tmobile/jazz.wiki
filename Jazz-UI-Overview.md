@@ -12,7 +12,7 @@ Jazz platform provides a user interface for serverless application service creat
 Note:
 
 * Once the installation is complete, url for Jazz UI along with credentials to login would have been made available during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status).
-* Please refer to the [CI/CD](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins) wiki to learn more about the workflows behind service creation, service deletion and deployments.
+* Please refer to the [CI/CD](https://github.com/tmobile/jazz/wiki/Continuous-Integration-&-Continuous-Delivery-using-Jenkins) wiki to learn more about the workflows behind service creation, service deletion and deployments.
 
 ## Home Page
 
@@ -75,4 +75,4 @@ To delete a service, click the button 'Delete Service' on the service details pa
 * Delete button will be enabled after you provide the service name in the text box. Click on Delete button to delete the service.
 * Service deletion will take few minutes and the status of the service will be updated to reflect the current state of the service.
 
-Please refer to [CI-CD-using-Jenkins](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins#delete-service) for workflow details for deleting a service.
+Please refer to [docs](https://github.com/tmobile/jazz/wiki/Continuous-Integration-&-Continuous-Delivery-using-Jenkins#delete-service) here for workflow details for deleting a service.
