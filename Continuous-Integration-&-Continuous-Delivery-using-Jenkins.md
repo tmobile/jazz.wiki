@@ -1,5 +1,9 @@
 # Overview
 
+Here is an overview of user interaction with Jazz during service creation & deployment - 
+
+![Development Workflow](https://github.com/tmobile/jazz-content/blob/master/wiki/images/cicd/deployment-workflow.png)
+
 Jazz Framework uses Jenkins as the CI/CD platform to deploy Jazz Services. Admins can login into Jenkins service using the credentials you provided during [setup](https://github.com/tmobile/jazz-installer/wiki/Jazz-Supported-Installations#installation---status). 
 
 * [Create Service](#create-service)
