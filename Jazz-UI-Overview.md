@@ -45,7 +45,7 @@ For creating a new service:
 * Click on 'Submit' button to create your service!
 * Once the service is successfully created, click on "Done" button and the screen returns to service catalog page where you would see your new service momentarily.
 
-Please refer to [create-service](https://github.com/tmobile/jazz/wiki/CI-CD-using-Jenkins#create-service) wiki learn about the workflow for creating a service.
+Please refer to [create-service](https://github.com/tmobile/jazz/wiki/Continuous-Integration-&-Continuous-Delivery-using-Jenkins#create-service) to learn more about the workflow for creating a service.
 
 ## Service Details
 
