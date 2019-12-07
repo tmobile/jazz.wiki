@@ -1,7 +1,7 @@
 # Overview
 * [Introduction](https://github.com/tmobile/jazz/wiki#introduction)
 * [Features](https://github.com/tmobile/jazz/wiki#high-level-features)
-* [UI Overview](https://github.com/tmobile/jazz/wiki/Jazz-UI-Overview)
+* [UI Overview](https://github.com/tmobile/jazz/wiki#ui-overview)
 * [Installation](https://github.com/tmobile/jazz/wiki#installation)
 * [Video Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
 
@@ -37,6 +37,9 @@ Jazz is an open source product that accelerates adoption of serverless architect
 
 8. **Multiple accounts/regions**
     * Every enterprise manages their infrastructure under more than one accounts. Jazz multi account/region [extension](https://github.com/tmobile/jazz/releases/tag/v1.16) allows you to add support for multiple accounts & regions to an existing Jazz environment. Developers can simply select the target account & region to deploy their serverless service.
+
+# UI Overview
+Jazz UI overview is available [here](https://github.com/tmobile/jazz/wiki/Jazz-UI-Overview).
 
 # Installation
 Please follow the instructions in [Jazz Installer](https://github.com/tmobile/jazz-installer/wiki)'s wiki.
