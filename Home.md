@@ -6,7 +6,10 @@
 * [Video Tutorials](https://github.com/tmobile/jazz/wiki#tutorials)
 
 # Introduction
-Jazz is an open source product that accelerates adoption of serverless architectures. Jazz helps your developers focus on code instead of managing infrastructure required for building and deploying your serverless applications. As of today, Jazz can be deployed to any AWS environment using an automated [installer](https://github.com/tmobile/jazz-installer/wiki).
+Jazz is an open source product that accelerates adoption of serverless architectures. Jazz helps your developers focus on code instead of managing infrastructure required for building and deploying your serverless applications. As of today, Jazz can be deployed to your AWS account using an automated [installer](https://github.com/tmobile/jazz-installer/wiki). Various managed services in AWS (shown below) are leveraged to deliver the Jazz developer experience.
+
+![AWS](https://github.com/tmobile/jazz/blob/master/misc/jazz-deployed-in-aws.png)
+
 
 # High Level Features
 
